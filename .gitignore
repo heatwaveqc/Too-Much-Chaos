@@ -1,0 +1,11 @@
+# Local build and runtime artifacts
+.gradle/
+build/
+run/
+logs/
+crash-reports/
+saves/
+*.jar
+*.zip
+.env
+.idea/
