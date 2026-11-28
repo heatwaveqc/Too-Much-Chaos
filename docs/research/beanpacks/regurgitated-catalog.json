@@ -1,0 +1,4573 @@
+[
+  {
+    "name": "Just Enough Items (JEI)",
+    "curse_project_id": 238222,
+    "index_id": 1,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jei",
+    "categories": []
+  },
+  {
+    "name": "JourneyMap",
+    "curse_project_id": 32274,
+    "index_id": 2,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap",
+    "categories": []
+  },
+  {
+    "name": "AppleSkin",
+    "curse_project_id": 248787,
+    "index_id": 3,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/appleskin",
+    "categories": []
+  },
+  {
+    "name": "Neat",
+    "curse_project_id": 238372,
+    "index_id": 7,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/neat",
+    "categories": []
+  },
+  {
+    "name": "Enchantment Descriptions",
+    "curse_project_id": 250419,
+    "index_id": 11,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions",
+    "categories": []
+  },
+  {
+    "name": "Nature's Compass",
+    "curse_project_id": 252848,
+    "index_id": 12,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/natures-compass",
+    "categories": []
+  },
+  {
+    "name": "Mod Name Tooltip",
+    "curse_project_id": 238747,
+    "index_id": 15,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mod-name-tooltip",
+    "categories": []
+  },
+  {
+    "name": "FTB Quests",
+    "curse_project_id": 289412,
+    "index_id": 24,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+    "categories": []
+  },
+  {
+    "name": "KubeJS",
+    "curse_project_id": 238086,
+    "index_id": 99,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs",
+    "categories": []
+  },
+  {
+    "name": "Jade 🔍",
+    "curse_project_id": 324717,
+    "index_id": 351,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade",
+    "categories": []
+  },
+  {
+    "name": "Crash Utilities",
+    "curse_project_id": 371813,
+    "index_id": 540,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/crash-utilities",
+    "categories": []
+  },
+  {
+    "name": "Cardinal Components API",
+    "curse_project_id": 318449,
+    "index_id": 556,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cardinal-components-api",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Generators",
+    "curse_project_id": 268566,
+    "index_id": 943,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-generators",
+    "categories": []
+  },
+  {
+    "name": "Mystical Agradditions",
+    "curse_project_id": 256247,
+    "index_id": 944,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mystical-agradditions",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Tools",
+    "curse_project_id": 268567,
+    "index_id": 945,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-tools",
+    "categories": []
+  },
+  {
+    "name": "Common Capabilities",
+    "curse_project_id": 247007,
+    "index_id": 946,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/common-capabilities",
+    "categories": []
+  },
+  {
+    "name": "Integrated Tunnels",
+    "curse_project_id": 251389,
+    "index_id": 949,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels",
+    "categories": []
+  },
+  {
+    "name": "Refined Storage Addons",
+    "curse_project_id": 272302,
+    "index_id": 950,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-addons",
+    "categories": []
+  },
+  {
+    "name": "Immersive Petroleum",
+    "curse_project_id": 268250,
+    "index_id": 952,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum",
+    "categories": []
+  },
+  {
+    "name": "Yoyos",
+    "curse_project_id": 262692,
+    "index_id": 969,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yoyos",
+    "categories": []
+  },
+  {
+    "name": "AIOT Botania",
+    "curse_project_id": 294815,
+    "index_id": 993,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aiot-botania",
+    "categories": []
+  },
+  {
+    "name": "Aether: Lost Content Addon",
+    "curse_project_id": 318602,
+    "index_id": 1015,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether-lost-content",
+    "categories": []
+  },
+  {
+    "name": "Baubley Heart Canisters",
+    "curse_project_id": 282947,
+    "index_id": 1028,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/baubley-heart-canisters",
+    "categories": []
+  },
+  {
+    "name": "Mystical Agriculture Tiered Crystals",
+    "curse_project_id": 299045,
+    "index_id": 1029,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mystical-agriculture-tiered-crystals",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Additions",
+    "curse_project_id": 345425,
+    "index_id": 1037,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-additions",
+    "categories": []
+  },
+  {
+    "name": "Botanic Additions",
+    "curse_project_id": 310637,
+    "index_id": 1039,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botanic-additions",
+    "categories": []
+  },
+  {
+    "name": "Integrated Terminals",
+    "curse_project_id": 295910,
+    "index_id": 1058,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/integrated-terminals",
+    "categories": []
+  },
+  {
+    "name": "PackagedExCrafting",
+    "curse_project_id": 322861,
+    "index_id": 1080,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/packagedexcrafting",
+    "categories": []
+  },
+  {
+    "name": "Mystical Adaptations",
+    "curse_project_id": 325892,
+    "index_id": 1092,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mystical-adaptations",
+    "categories": []
+  },
+  {
+    "name": "Draconic Additions",
+    "curse_project_id": 314515,
+    "index_id": 1129,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/draconicadditions",
+    "categories": []
+  },
+  {
+    "name": "Refined Storage: Requestify",
+    "curse_project_id": 307788,
+    "index_id": 1131,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rs-requestify",
+    "categories": []
+  },
+  {
+    "name": "ProjectE Integration",
+    "curse_project_id": 313402,
+    "index_id": 1136,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/projecte-integration",
+    "categories": []
+  },
+  {
+    "name": "Integrated Crafting",
+    "curse_project_id": 287357,
+    "index_id": 1139,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/integrated-crafting",
+    "categories": []
+  },
+  {
+    "name": "Rings of Ascension",
+    "curse_project_id": 379208,
+    "index_id": 1556,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rings-of-ascension",
+    "categories": []
+  },
+  {
+    "name": "Mystical Customization",
+    "curse_project_id": 280441,
+    "index_id": 1567,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mystical-customization",
+    "categories": []
+  },
+  {
+    "name": "XNet Gases",
+    "curse_project_id": 383182,
+    "index_id": 2136,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xnet-gases",
+    "categories": []
+  },
+  {
+    "name": "Applied Energistics 2",
+    "curse_project_id": 223794,
+    "index_id": 2139,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2",
+    "categories": []
+  },
+  {
+    "name": "Tinkers Construct",
+    "curse_project_id": 74072,
+    "index_id": 2140,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct",
+    "categories": []
+  },
+  {
+    "name": "Thermal Foundation",
+    "curse_project_id": 222880,
+    "index_id": 2145,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-foundation",
+    "categories": []
+  },
+  {
+    "name": "Botania",
+    "curse_project_id": 225643,
+    "index_id": 2146,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botania",
+    "categories": []
+  },
+  {
+    "name": "Mekanism",
+    "curse_project_id": 268560,
+    "index_id": 2148,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism",
+    "categories": []
+  },
+  {
+    "name": "Mystical Agriculture",
+    "curse_project_id": 246640,
+    "index_id": 2149,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mystical-agriculture",
+    "categories": []
+  },
+  {
+    "name": "Dark Utilities",
+    "curse_project_id": 242195,
+    "index_id": 2152,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dark-utilities",
+    "categories": []
+  },
+  {
+    "name": "Cyclic",
+    "curse_project_id": 239286,
+    "index_id": 2153,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cyclic",
+    "categories": []
+  },
+  {
+    "name": "Ender IO",
+    "curse_project_id": 64578,
+    "index_id": 2154,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ender-io",
+    "categories": []
+  },
+  {
+    "name": "Draconic Evolution",
+    "curse_project_id": 223565,
+    "index_id": 2156,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/draconic-evolution",
+    "categories": []
+  },
+  {
+    "name": "Thermal Innovation",
+    "curse_project_id": 291737,
+    "index_id": 2158,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-innovation",
+    "categories": []
+  },
+  {
+    "name": "Aquaculture 2",
+    "curse_project_id": 60028,
+    "index_id": 2159,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aquaculture",
+    "categories": []
+  },
+  {
+    "name": "Blood Magic ",
+    "curse_project_id": 224791,
+    "index_id": 2160,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/blood-magic",
+    "categories": []
+  },
+  {
+    "name": "Thermal Cultivation",
+    "curse_project_id": 271835,
+    "index_id": 2162,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-cultivation",
+    "categories": []
+  },
+  {
+    "name": "ProjectE",
+    "curse_project_id": 226410,
+    "index_id": 2164,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/projecte",
+    "categories": []
+  },
+  {
+    "name": "Redstone Arsenal",
+    "curse_project_id": 70631,
+    "index_id": 2167,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/redstone-arsenal",
+    "categories": []
+  },
+  {
+    "name": "Iron Jetpacks",
+    "curse_project_id": 284497,
+    "index_id": 2177,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iron-jetpacks",
+    "categories": []
+  },
+  {
+    "name": "Pickle Tweaks",
+    "curse_project_id": 238761,
+    "index_id": 2180,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pickle-tweaks",
+    "categories": []
+  },
+  {
+    "name": "Curios API",
+    "curse_project_id": 309927,
+    "index_id": 2188,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/curios",
+    "categories": []
+  },
+  {
+    "name": "Scannable",
+    "curse_project_id": 266784,
+    "index_id": 2189,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/scannable",
+    "categories": []
+  },
+  {
+    "name": "Nature's Aura",
+    "curse_project_id": 306626,
+    "index_id": 2197,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/natures-aura",
+    "categories": []
+  },
+  {
+    "name": "Forbidden and Arcanus",
+    "curse_project_id": 309858,
+    "index_id": 2201,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus",
+    "categories": []
+  },
+  {
+    "name": "The Aether",
+    "curse_project_id": 255308,
+    "index_id": 2202,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether",
+    "categories": []
+  },
+  {
+    "name": "Create",
+    "curse_project_id": 328085,
+    "index_id": 2289,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create",
+    "categories": []
+  },
+  {
+    "name": "Charm of Undying (Fabric/Forge/Quilt)",
+    "curse_project_id": 316873,
+    "index_id": 2310,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/charm-of-undying",
+    "categories": []
+  },
+  {
+    "name": "Armourer's Workshop",
+    "curse_project_id": 229523,
+    "index_id": 2365,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/armourers-workshop",
+    "categories": []
+  },
+  {
+    "name": "Capsule",
+    "curse_project_id": 235338,
+    "index_id": 2385,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/capsule",
+    "categories": []
+  },
+  {
+    "name": "Mahou Tsukai",
+    "curse_project_id": 342543,
+    "index_id": 2391,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mahou-tsukai",
+    "categories": []
+  },
+  {
+    "name": "Gobber",
+    "curse_project_id": 301700,
+    "index_id": 2417,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gobber",
+    "categories": []
+  },
+  {
+    "name": "Corail Recycler",
+    "curse_project_id": 243049,
+    "index_id": 2441,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corail-recycler",
+    "categories": []
+  },
+  {
+    "name": "Enigmatic Legacy",
+    "curse_project_id": 336184,
+    "index_id": 2454,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy",
+    "categories": []
+  },
+  {
+    "name": "MC Paint",
+    "curse_project_id": 301829,
+    "index_id": 2571,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mc-paint",
+    "categories": []
+  },
+  {
+    "name": "Artifacts",
+    "curse_project_id": 312353,
+    "index_id": 2575,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/artifacts",
+    "categories": []
+  },
+  {
+    "name": "Occultism",
+    "curse_project_id": 361026,
+    "index_id": 3387,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/occultism",
+    "categories": []
+  },
+  {
+    "name": "Cupboard",
+    "curse_project_id": 326652,
+    "index_id": 4526,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cupboard",
+    "categories": []
+  },
+  {
+    "name": "Macaw's Bridges",
+    "curse_project_id": 351725,
+    "index_id": 6120,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-bridges",
+    "categories": []
+  },
+  {
+    "name": "Macaw's Roofs",
+    "curse_project_id": 352039,
+    "index_id": 6125,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-roofs",
+    "categories": []
+  },
+  {
+    "name": "Dungeon Crawl",
+    "curse_project_id": 324973,
+    "index_id": 6141,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dungeon-crawl",
+    "categories": []
+  },
+  {
+    "name": "Valkyrien Skies (Forge/Fabric)",
+    "curse_project_id": 258371,
+    "index_id": 6201,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies",
+    "categories": []
+  },
+  {
+    "name": "Repurposed Structures",
+    "curse_project_id": 368293,
+    "index_id": 6210,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/repurposed-structures",
+    "categories": []
+  },
+  {
+    "name": "Lootr",
+    "curse_project_id": 361276,
+    "index_id": 6410,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lootr",
+    "categories": []
+  },
+  {
+    "name": "Animus",
+    "curse_project_id": 229664,
+    "index_id": 6490,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/animus",
+    "categories": []
+  },
+  {
+    "name": "Mouse Tweaks",
+    "curse_project_id": 60089,
+    "index_id": 6508,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
+    "categories": []
+  },
+  {
+    "name": "Cooking for Blockheads",
+    "curse_project_id": 231484,
+    "index_id": 6512,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cooking-for-blockheads",
+    "categories": []
+  },
+  {
+    "name": "Industrial Foregoing",
+    "curse_project_id": 266515,
+    "index_id": 6516,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing",
+    "categories": []
+  },
+  {
+    "name": "Thermal Expansion",
+    "curse_project_id": 69163,
+    "index_id": 6517,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-expansion",
+    "categories": []
+  },
+  {
+    "name": "Reliquary Reincarnations",
+    "curse_project_id": 241319,
+    "index_id": 6528,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/reliquary-reincarnations",
+    "categories": []
+  },
+  {
+    "name": "RFTools Storage",
+    "curse_project_id": 350006,
+    "index_id": 6538,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rftools-storage",
+    "categories": []
+  },
+  {
+    "name": "LittleTiles",
+    "curse_project_id": 257818,
+    "index_id": 6539,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/littletiles",
+    "categories": []
+  },
+  {
+    "name": "CompactStorage",
+    "curse_project_id": 223703,
+    "index_id": 6542,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/compactstorage",
+    "categories": []
+  },
+  {
+    "name": "Treasure2",
+    "curse_project_id": 289760,
+    "index_id": 6548,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/treasure2",
+    "categories": []
+  },
+  {
+    "name": "EnderTanks",
+    "curse_project_id": 59613,
+    "index_id": 6581,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/endertanks",
+    "categories": []
+  },
+  {
+    "name": "Iron Furnaces",
+    "curse_project_id": 237664,
+    "index_id": 6586,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iron-furnaces",
+    "categories": []
+  },
+  {
+    "name": "MultiStorage",
+    "curse_project_id": 244864,
+    "index_id": 6588,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/multistorage",
+    "categories": []
+  },
+  {
+    "name": "EnderChests",
+    "curse_project_id": 363535,
+    "index_id": 6626,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enderchests",
+    "categories": []
+  },
+  {
+    "name": "Tom's Simple Storage Mod",
+    "curse_project_id": 378609,
+    "index_id": 6773,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/toms-storage",
+    "categories": []
+  },
+  {
+    "name": "Where Is It",
+    "curse_project_id": 378036,
+    "index_id": 6813,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/where-is-it",
+    "categories": []
+  },
+  {
+    "name": "Advanced Generators",
+    "curse_project_id": 223622,
+    "index_id": 6959,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-generators",
+    "categories": []
+  },
+  {
+    "name": "Waystones",
+    "curse_project_id": 245755,
+    "index_id": 7020,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/waystones",
+    "categories": []
+  },
+  {
+    "name": "Corail Tombstone",
+    "curse_project_id": 243707,
+    "index_id": 7021,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corail-tombstone",
+    "categories": []
+  },
+  {
+    "name": "Apotheosis",
+    "curse_project_id": 313970,
+    "index_id": 7023,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis",
+    "categories": []
+  },
+  {
+    "name": "Ensorcellation",
+    "curse_project_id": 349447,
+    "index_id": 7035,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ensorcellation",
+    "categories": []
+  },
+  {
+    "name": "Potions Master",
+    "curse_project_id": 356801,
+    "index_id": 7050,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/potionsmaster",
+    "categories": []
+  },
+  {
+    "name": "Roots Classic",
+    "curse_project_id": 295780,
+    "index_id": 7080,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/roots-classic",
+    "categories": []
+  },
+  {
+    "name": "Entangled",
+    "curse_project_id": 301034,
+    "index_id": 7178,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/entangled",
+    "categories": []
+  },
+  {
+    "name": "Immersive Engineering",
+    "curse_project_id": 231951,
+    "index_id": 7593,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immersive-engineering",
+    "categories": []
+  },
+  {
+    "name": "Thermal Dynamics",
+    "curse_project_id": 227443,
+    "index_id": 7594,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics",
+    "categories": []
+  },
+  {
+    "name": "XNet",
+    "curse_project_id": 260912,
+    "index_id": 7595,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xnet",
+    "categories": []
+  },
+  {
+    "name": "Mob Grinding Utils",
+    "curse_project_id": 254241,
+    "index_id": 7599,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mob-grinding-utils",
+    "categories": []
+  },
+  {
+    "name": "Flux Networks",
+    "curse_project_id": 248020,
+    "index_id": 7600,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/flux-networks",
+    "categories": []
+  },
+  {
+    "name": "Integrated Dynamics",
+    "curse_project_id": 236307,
+    "index_id": 7602,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics",
+    "categories": []
+  },
+  {
+    "name": "RFTools Power",
+    "curse_project_id": 290209,
+    "index_id": 7604,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rftools-power",
+    "categories": []
+  },
+  {
+    "name": "RFTools Control",
+    "curse_project_id": 250763,
+    "index_id": 7614,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rftools-control",
+    "categories": []
+  },
+  {
+    "name": "Security Craft",
+    "curse_project_id": 64760,
+    "index_id": 7628,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/security-craft",
+    "categories": []
+  },
+  {
+    "name": "Click Machine",
+    "curse_project_id": 298275,
+    "index_id": 7632,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/click-machine",
+    "categories": []
+  },
+  {
+    "name": "RFTools Builder",
+    "curse_project_id": 347706,
+    "index_id": 7636,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rftools-builder",
+    "categories": []
+  },
+  {
+    "name": "RFTools Utility",
+    "curse_project_id": 342466,
+    "index_id": 7638,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rftools-utility",
+    "categories": []
+  },
+  {
+    "name": "Alchemistry",
+    "curse_project_id": 293425,
+    "index_id": 7651,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alchemistry",
+    "categories": []
+  },
+  {
+    "name": "PackagedAuto",
+    "curse_project_id": 308380,
+    "index_id": 7680,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/packagedauto",
+    "categories": []
+  },
+  {
+    "name": "Additional Enchanted Miner",
+    "curse_project_id": 282837,
+    "index_id": 7698,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/additional-enchanted-miner",
+    "categories": []
+  },
+  {
+    "name": "ChemLib",
+    "curse_project_id": 340666,
+    "index_id": 7746,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chemlib",
+    "categories": []
+  },
+  {
+    "name": "OpenBlocks Elevator",
+    "curse_project_id": 250832,
+    "index_id": 8332,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator",
+    "categories": []
+  },
+  {
+    "name": "AgriCraft",
+    "curse_project_id": 225635,
+    "index_id": 8535,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/agricraft",
+    "categories": []
+  },
+  {
+    "name": "Productive Bees",
+    "curse_project_id": 377897,
+    "index_id": 8552,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/productivebees",
+    "categories": []
+  },
+  {
+    "name": "Quark",
+    "curse_project_id": 243121,
+    "index_id": 8581,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/quark",
+    "categories": []
+  },
+  {
+    "name": "Botany Pots",
+    "curse_project_id": 353928,
+    "index_id": 8591,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botany-pots",
+    "categories": []
+  },
+  {
+    "name": "Pam's HarvestCraft 2 - Trees",
+    "curse_project_id": 365460,
+    "index_id": 8622,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-trees",
+    "categories": []
+  },
+  {
+    "name": "Comforts",
+    "curse_project_id": 276951,
+    "index_id": 9355,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/comforts",
+    "categories": []
+  },
+  {
+    "name": "Wither Skeleton Tweaks",
+    "curse_project_id": 255902,
+    "index_id": 9360,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks",
+    "categories": []
+  },
+  {
+    "name": "FastFurnace",
+    "curse_project_id": 299540,
+    "index_id": 9916,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fastfurnace",
+    "categories": []
+  },
+  {
+    "name": "Rats",
+    "curse_project_id": 323596,
+    "index_id": 9919,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rats",
+    "categories": []
+  },
+  {
+    "name": "Corail Woodcutter",
+    "curse_project_id": 331983,
+    "index_id": 9923,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corail-woodcutter",
+    "categories": []
+  },
+  {
+    "name": "Extreme Reactors",
+    "curse_project_id": 250277,
+    "index_id": 10011,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extreme-reactors",
+    "categories": []
+  },
+  {
+    "name": "RFTools Base",
+    "curse_project_id": 326041,
+    "index_id": 10012,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rftools-base",
+    "categories": []
+  },
+  {
+    "name": "Tesseract",
+    "curse_project_id": 379232,
+    "index_id": 10029,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tesseract",
+    "categories": []
+  },
+  {
+    "name": "Modular Routers",
+    "curse_project_id": 250294,
+    "index_id": 10065,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modular-routers",
+    "categories": []
+  },
+  {
+    "name": "Bookshelf",
+    "curse_project_id": 228525,
+    "index_id": 10126,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bookshelf",
+    "categories": []
+  },
+  {
+    "name": "Controlling",
+    "curse_project_id": 250398,
+    "index_id": 10127,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/controlling",
+    "categories": []
+  },
+  {
+    "name": "Default Options",
+    "curse_project_id": 232131,
+    "index_id": 10131,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/default-options",
+    "categories": []
+  },
+  {
+    "name": "KleeSlabs",
+    "curse_project_id": 241895,
+    "index_id": 10134,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kleeslabs",
+    "categories": []
+  },
+  {
+    "name": "Torchmaster",
+    "curse_project_id": 254268,
+    "index_id": 10135,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/torchmaster",
+    "categories": []
+  },
+  {
+    "name": "Crafting Tweaks",
+    "curse_project_id": 233071,
+    "index_id": 10136,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks",
+    "categories": []
+  },
+  {
+    "name": "Bad Wither No Cookie - Reloaded",
+    "curse_project_id": 261251,
+    "index_id": 10140,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bad-wither-no-cookie-reloaded",
+    "categories": []
+  },
+  {
+    "name": "Inventory Sorter",
+    "curse_project_id": 240633,
+    "index_id": 10144,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-sorter",
+    "categories": []
+  },
+  {
+    "name": "TrashSlot",
+    "curse_project_id": 235577,
+    "index_id": 10160,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/trashslot",
+    "categories": []
+  },
+  {
+    "name": "MmmMmmMmmMmm (Target Dummy)",
+    "curse_project_id": 225738,
+    "index_id": 10200,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm",
+    "categories": []
+  },
+  {
+    "name": "Citadel",
+    "curse_project_id": 331936,
+    "index_id": 10248,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/citadel",
+    "categories": []
+  },
+  {
+    "name": "Allthemodium",
+    "curse_project_id": 364466,
+    "index_id": 10288,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/allthemodium",
+    "categories": []
+  },
+  {
+    "name": "Interaction Wheel",
+    "curse_project_id": 256287,
+    "index_id": 10326,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/interaction-wheel",
+    "categories": []
+  },
+  {
+    "name": "Extreme sound muffler - (Neo)",
+    "curse_project_id": 363363,
+    "index_id": 10378,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extreme-sound-muffler",
+    "categories": []
+  },
+  {
+    "name": "Collective",
+    "curse_project_id": 342584,
+    "index_id": 12044,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/collective",
+    "categories": []
+  },
+  {
+    "name": "Fast Leaf Decay",
+    "curse_project_id": 230976,
+    "index_id": 12473,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fast-leaf-decay",
+    "categories": []
+  },
+  {
+    "name": "Farming for Blockheads",
+    "curse_project_id": 261924,
+    "index_id": 12475,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads",
+    "categories": []
+  },
+  {
+    "name": "Spice of Life: Carrot Edition",
+    "curse_project_id": 277616,
+    "index_id": 12476,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/spice-of-life-carrot-edition",
+    "categories": []
+  },
+  {
+    "name": "Ender Crop",
+    "curse_project_id": 242269,
+    "index_id": 12485,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ender-crop",
+    "categories": []
+  },
+  {
+    "name": "Pam's HarvestCraft 2 - Crops",
+    "curse_project_id": 361385,
+    "index_id": 12498,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-crops",
+    "categories": []
+  },
+  {
+    "name": "ForgeEndertech",
+    "curse_project_id": 244844,
+    "index_id": 12648,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/forgeendertech",
+    "categories": []
+  },
+  {
+    "name": "Mantle",
+    "curse_project_id": 74924,
+    "index_id": 12649,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mantle",
+    "categories": []
+  },
+  {
+    "name": "CodeChicken Lib 1.8.+",
+    "curse_project_id": 242818,
+    "index_id": 12650,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8",
+    "categories": []
+  },
+  {
+    "name": "CoFH Core",
+    "curse_project_id": 69162,
+    "index_id": 12654,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cofh-core",
+    "categories": []
+  },
+  {
+    "name": "Placebo",
+    "curse_project_id": 283644,
+    "index_id": 12655,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/placebo",
+    "categories": []
+  },
+  {
+    "name": "McJtyLib",
+    "curse_project_id": 233105,
+    "index_id": 12657,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mcjtylib",
+    "categories": []
+  },
+  {
+    "name": "BdLib",
+    "curse_project_id": 70496,
+    "index_id": 12658,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bdlib",
+    "categories": []
+  },
+  {
+    "name": "Patchouli",
+    "curse_project_id": 306770,
+    "index_id": 12661,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/patchouli",
+    "categories": []
+  },
+  {
+    "name": "Cucumber Library",
+    "curse_project_id": 272335,
+    "index_id": 12663,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cucumber",
+    "categories": []
+  },
+  {
+    "name": "Cyclops Core",
+    "curse_project_id": 232758,
+    "index_id": 12664,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cyclops-core",
+    "categories": []
+  },
+  {
+    "name": "CB Multipart",
+    "curse_project_id": 258426,
+    "index_id": 12666,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cb-multipart",
+    "categories": []
+  },
+  {
+    "name": "ZeroCore 2",
+    "curse_project_id": 247921,
+    "index_id": 12679,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/zerocore",
+    "categories": []
+  },
+  {
+    "name": "Brandon's Core",
+    "curse_project_id": 231382,
+    "index_id": 12680,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/brandons-core",
+    "categories": []
+  },
+  {
+    "name": "CreativeCore",
+    "curse_project_id": 257814,
+    "index_id": 12682,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/creativecore",
+    "categories": []
+  },
+  {
+    "name": "Item Filters",
+    "curse_project_id": 309674,
+    "index_id": 12684,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/item-filters",
+    "categories": []
+  },
+  {
+    "name": "U Team Core",
+    "curse_project_id": 273744,
+    "index_id": 12689,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/u-team-core",
+    "categories": []
+  },
+  {
+    "name": "HammerLib",
+    "curse_project_id": 247401,
+    "index_id": 12691,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hammer-lib",
+    "categories": []
+  },
+  {
+    "name": "Titanium",
+    "curse_project_id": 287342,
+    "index_id": 12694,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/titanium",
+    "categories": []
+  },
+  {
+    "name": "ShetiPhianCore",
+    "curse_project_id": 71738,
+    "index_id": 12701,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/shetiphiancore",
+    "categories": []
+  },
+  {
+    "name": "GottschCore",
+    "curse_project_id": 272450,
+    "index_id": 12710,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gottschcore",
+    "categories": []
+  },
+  {
+    "name": "Caelus API",
+    "curse_project_id": 308989,
+    "index_id": 12713,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/caelus",
+    "categories": []
+  },
+  {
+    "name": "AlchemyLib",
+    "curse_project_id": 293426,
+    "index_id": 12714,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alchemylib",
+    "categories": []
+  },
+  {
+    "name": "Cloth Config API",
+    "curse_project_id": 348521,
+    "index_id": 12716,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
+    "categories": []
+  },
+  {
+    "name": "Kiwi 🥝",
+    "curse_project_id": 303657,
+    "index_id": 12726,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kiwi",
+    "categories": []
+  },
+  {
+    "name": "CoroUtil",
+    "curse_project_id": 237749,
+    "index_id": 12730,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/coroutil",
+    "categories": []
+  },
+  {
+    "name": "Scalable Cat's Force",
+    "curse_project_id": 320926,
+    "index_id": 12741,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/scalable-cats-force",
+    "categories": []
+  },
+  {
+    "name": "Open Loader",
+    "curse_project_id": 354339,
+    "index_id": 12780,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/open-loader",
+    "categories": []
+  },
+  {
+    "name": "Fabric Language Kotlin",
+    "curse_project_id": 308769,
+    "index_id": 12836,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin",
+    "categories": []
+  },
+  {
+    "name": "Kotlin for Forge",
+    "curse_project_id": 351264,
+    "index_id": 12884,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kotlin-for-forge",
+    "categories": []
+  },
+  {
+    "name": "GunpowderLib",
+    "curse_project_id": 356646,
+    "index_id": 13095,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gunpowderlib",
+    "categories": []
+  },
+  {
+    "name": "Pehkui",
+    "curse_project_id": 319596,
+    "index_id": 13106,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pehkui",
+    "categories": []
+  },
+  {
+    "name": "Toast Control",
+    "curse_project_id": 271740,
+    "index_id": 13286,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/toast-control",
+    "categories": []
+  },
+  {
+    "name": "Cosmetic Armor Reworked",
+    "curse_project_id": 237307,
+    "index_id": 13289,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked",
+    "categories": []
+  },
+  {
+    "name": "Macaw's Windows",
+    "curse_project_id": 363569,
+    "index_id": 13314,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-windows",
+    "categories": []
+  },
+  {
+    "name": "Simply Light",
+    "curse_project_id": 300331,
+    "index_id": 13325,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/simply-light",
+    "categories": []
+  },
+  {
+    "name": "Snow Under Trees",
+    "curse_project_id": 353942,
+    "index_id": 13351,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/snow-under-trees",
+    "categories": []
+  },
+  {
+    "name": "Macaw's Doors",
+    "curse_project_id": 378646,
+    "index_id": 13366,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-doors",
+    "categories": []
+  },
+  {
+    "name": "CleanView",
+    "curse_project_id": 226889,
+    "index_id": 13368,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cleanview",
+    "categories": []
+  },
+  {
+    "name": "FancyMenu",
+    "curse_project_id": 367706,
+    "index_id": 13391,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fancymenu",
+    "categories": []
+  },
+  {
+    "name": "DEUF - Duplicate Entity UUID Fix",
+    "curse_project_id": 296646,
+    "index_id": 13480,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/deuf-duplicate-entity-uuid-fix",
+    "categories": []
+  },
+  {
+    "name": "spark",
+    "curse_project_id": 361579,
+    "index_id": 14221,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/spark",
+    "categories": []
+  },
+  {
+    "name": "Biomes O' Plenty",
+    "curse_project_id": 220318,
+    "index_id": 14296,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty",
+    "categories": []
+  },
+  {
+    "name": "The Bumblezone (NeoForge/Forge)",
+    "curse_project_id": 362479,
+    "index_id": 14303,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/the-bumblezone-forge",
+    "categories": []
+  },
+  {
+    "name": "AI Improvements: Performance Tuning",
+    "curse_project_id": 233019,
+    "index_id": 14424,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements",
+    "categories": []
+  },
+  {
+    "name": "Dragon Mounts: Legacy",
+    "curse_project_id": 375088,
+    "index_id": 14488,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dragon-mounts-legacy",
+    "categories": []
+  },
+  {
+    "name": "Solar Flux Reborn",
+    "curse_project_id": 246974,
+    "index_id": 14740,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/solar-flux-reborn",
+    "categories": []
+  },
+  {
+    "name": "FastWorkbench",
+    "curse_project_id": 288885,
+    "index_id": 14744,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fastworkbench",
+    "categories": []
+  },
+  {
+    "name": "NetherPortalFix",
+    "curse_project_id": 241160,
+    "index_id": 14745,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/netherportalfix",
+    "categories": []
+  },
+  {
+    "name": "In Control!",
+    "curse_project_id": 257356,
+    "index_id": 14746,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/in-control",
+    "categories": []
+  },
+  {
+    "name": "AttributeFix",
+    "curse_project_id": 280510,
+    "index_id": 14748,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/attributefix",
+    "categories": []
+  },
+  {
+    "name": "Just Another Void Dimension",
+    "curse_project_id": 370890,
+    "index_id": 14947,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/javd",
+    "categories": []
+  },
+  {
+    "name": "Pam's HarvestCraft 2 - Food Core",
+    "curse_project_id": 372534,
+    "index_id": 15215,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-core",
+    "categories": []
+  },
+  {
+    "name": "FTB Ultimine",
+    "curse_project_id": 386134,
+    "index_id": 16199,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge",
+    "categories": []
+  },
+  {
+    "name": "Structure Gel API",
+    "curse_project_id": 378802,
+    "index_id": 16343,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/structure-gel-api",
+    "categories": []
+  },
+  {
+    "name": "GeckoLib",
+    "curse_project_id": 388172,
+    "index_id": 16533,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+    "categories": []
+  },
+  {
+    "name": "Polymorph",
+    "curse_project_id": 388800,
+    "index_id": 16680,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/polymorph",
+    "categories": []
+  },
+  {
+    "name": "Starter Kit",
+    "curse_project_id": 390717,
+    "index_id": 16833,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/starter-kit",
+    "categories": []
+  },
+  {
+    "name": "Pedestals",
+    "curse_project_id": 392039,
+    "index_id": 16879,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pedestals",
+    "categories": []
+  },
+  {
+    "name": "Vending Machine",
+    "curse_project_id": 392236,
+    "index_id": 17090,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/vending-machine",
+    "categories": []
+  },
+  {
+    "name": "Runelic",
+    "curse_project_id": 393149,
+    "index_id": 17092,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/runelic",
+    "categories": []
+  },
+  {
+    "name": "Simple Magnets",
+    "curse_project_id": 394140,
+    "index_id": 17227,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/simple-magnets",
+    "categories": []
+  },
+  {
+    "name": "Trash Cans",
+    "curse_project_id": 394535,
+    "index_id": 17266,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/trash-cans",
+    "categories": []
+  },
+  {
+    "name": "Pig Pen Cipher",
+    "curse_project_id": 396234,
+    "index_id": 17657,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pig-pen-cipher",
+    "categories": []
+  },
+  {
+    "name": "Item Collectors",
+    "curse_project_id": 395620,
+    "index_id": 17693,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/item-collectors",
+    "categories": []
+  },
+  {
+    "name": "Construction Wand",
+    "curse_project_id": 399558,
+    "index_id": 17839,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/construction-wand",
+    "categories": []
+  },
+  {
+    "name": "Easy Villagers",
+    "curse_project_id": 400514,
+    "index_id": 18009,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/easy-villagers",
+    "categories": []
+  },
+  {
+    "name": "Macaw's Trapdoors",
+    "curse_project_id": 400933,
+    "index_id": 18214,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-trapdoors",
+    "categories": []
+  },
+  {
+    "name": "Pam's HarvestCraft 2 - Food Extended",
+    "curse_project_id": 402231,
+    "index_id": 18251,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft-2-food-extended",
+    "categories": []
+  },
+  {
+    "name": "Ars Nouveau",
+    "curse_project_id": 401955,
+    "index_id": 18270,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-nouveau",
+    "categories": []
+  },
+  {
+    "name": "FTB Chunks",
+    "curse_project_id": 314906,
+    "index_id": 18555,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge",
+    "categories": []
+  },
+  {
+    "name": "FTB Library",
+    "curse_project_id": 404465,
+    "index_id": 18571,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge",
+    "categories": []
+  },
+  {
+    "name": "FTB Teams",
+    "curse_project_id": 404468,
+    "index_id": 18581,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
+    "categories": []
+  },
+  {
+    "name": "FTB Ranks",
+    "curse_project_id": 314905,
+    "index_id": 18602,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge",
+    "categories": []
+  },
+  {
+    "name": "ATO - All the Ores",
+    "curse_project_id": 405593,
+    "index_id": 18718,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ato",
+    "categories": []
+  },
+  {
+    "name": "Botanical Machinery",
+    "curse_project_id": 395617,
+    "index_id": 18748,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botanical-machinery",
+    "categories": []
+  },
+  {
+    "name": "Thermal Locomotion",
+    "curse_project_id": 406959,
+    "index_id": 18853,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-locomotion",
+    "categories": []
+  },
+  {
+    "name": "ExtraStorage",
+    "curse_project_id": 410168,
+    "index_id": 19262,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extrastorage",
+    "categories": []
+  },
+  {
+    "name": "Konkrete",
+    "curse_project_id": 410295,
+    "index_id": 19298,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/konkrete",
+    "categories": []
+  },
+  {
+    "name": "FTB Essentials (Forge & Fabric)",
+    "curse_project_id": 410811,
+    "index_id": 19335,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-essentials",
+    "categories": []
+  },
+  {
+    "name": "Botany Trees",
+    "curse_project_id": 411357,
+    "index_id": 19426,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botany-trees",
+    "categories": []
+  },
+  {
+    "name": "MythicBotany",
+    "curse_project_id": 400058,
+    "index_id": 19502,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mythicbotany",
+    "categories": []
+  },
+  {
+    "name": "Supplementaries",
+    "curse_project_id": 412082,
+    "index_id": 19632,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/supplementaries",
+    "categories": []
+  },
+  {
+    "name": "LibX",
+    "curse_project_id": 412525,
+    "index_id": 19764,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/libx",
+    "categories": []
+  },
+  {
+    "name": "Rhino",
+    "curse_project_id": 416294,
+    "index_id": 20042,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rhino",
+    "categories": []
+  },
+  {
+    "name": "Gateways to Eternity",
+    "curse_project_id": 417802,
+    "index_id": 20260,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gateways-to-eternity",
+    "categories": []
+  },
+  {
+    "name": "Architectury API",
+    "curse_project_id": 419699,
+    "index_id": 20334,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+    "categories": []
+  },
+  {
+    "name": "Game Menu Remove GFARB",
+    "curse_project_id": 420519,
+    "index_id": 20480,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/game-menu-remove-gfarb",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Backpacks",
+    "curse_project_id": 422301,
+    "index_id": 20540,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks",
+    "categories": []
+  },
+  {
+    "name": "JAMD",
+    "curse_project_id": 422981,
+    "index_id": 20590,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jamd",
+    "categories": []
+  },
+  {
+    "name": "YUNG's API",
+    "curse_project_id": 421649,
+    "index_id": 20637,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-api",
+    "categories": []
+  },
+  {
+    "name": "Alex's Mobs",
+    "curse_project_id": 426558,
+    "index_id": 20780,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs",
+    "categories": []
+  },
+  {
+    "name": "Shrink.",
+    "curse_project_id": 426386,
+    "index_id": 20795,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/shrink_",
+    "categories": []
+  },
+  {
+    "name": "Valhelsia Core",
+    "curse_project_id": 416935,
+    "index_id": 20881,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/valhelsia-core",
+    "categories": []
+  },
+  {
+    "name": "Can't Sleep Clowns Will Eat Me",
+    "curse_project_id": 430957,
+    "index_id": 21180,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cant-sleep-clowns-will-eat-me",
+    "categories": []
+  },
+  {
+    "name": "FerriteCore",
+    "curse_project_id": 429235,
+    "index_id": 21221,
+    "url": "https://modrinth.com/mod/ferrite-core",
+    "categories": []
+  },
+  {
+    "name": "Majrusz Library",
+    "curse_project_id": 437409,
+    "index_id": 21750,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/majrusz-library",
+    "categories": []
+  },
+  {
+    "name": "SuperMartijn642's Config Lib",
+    "curse_project_id": 438332,
+    "index_id": 21782,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib",
+    "categories": []
+  },
+  {
+    "name": "Create Crafts & Additions",
+    "curse_project_id": 439890,
+    "index_id": 21964,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/createaddition",
+    "categories": []
+  },
+  {
+    "name": "FramedBlocks",
+    "curse_project_id": 441647,
+    "index_id": 22070,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/framedblocks",
+    "categories": []
+  },
+  {
+    "name": "Not Enough Crashes",
+    "curse_project_id": 353890,
+    "index_id": 22116,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-crashes-forge",
+    "categories": []
+  },
+  {
+    "name": "When Dungeons Arise - Forge!",
+    "curse_project_id": 442508,
+    "index_id": 22120,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise",
+    "categories": []
+  },
+  {
+    "name": "Relics",
+    "curse_project_id": 445274,
+    "index_id": 22291,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/relics-mod",
+    "categories": []
+  },
+  {
+    "name": "RSInfinityBooster",
+    "curse_project_id": 446870,
+    "index_id": 22556,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rsinfinitybooster",
+    "categories": []
+  },
+  {
+    "name": "Interdimensional Wireless Transmitter",
+    "curse_project_id": 452645,
+    "index_id": 22863,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/interdimensional-wireless-transmitter",
+    "categories": []
+  },
+  {
+    "name": "Macaw's Fences and Walls",
+    "curse_project_id": 453925,
+    "index_id": 22954,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/macaws-fences-and-walls",
+    "categories": []
+  },
+  {
+    "name": "Cable Tiers",
+    "curse_project_id": 454382,
+    "index_id": 22973,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cable-tiers",
+    "categories": []
+  },
+  {
+    "name": "SuperMartijn642's Core Lib",
+    "curse_project_id": 454372,
+    "index_id": 23043,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib",
+    "categories": []
+  },
+  {
+    "name": "Configured",
+    "curse_project_id": 457570,
+    "index_id": 23149,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/configured",
+    "categories": []
+  },
+  {
+    "name": "Things [Fabric]",
+    "curse_project_id": 456151,
+    "index_id": 23183,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/things-fabric",
+    "categories": []
+  },
+  {
+    "name": "Climb Ladders Fast [Fabric/Forge]",
+    "curse_project_id": 459522,
+    "index_id": 23195,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/climb-ladders-fast",
+    "categories": []
+  },
+  {
+    "name": "Redstone Pen",
+    "curse_project_id": 461710,
+    "index_id": 23341,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/redstone-pen",
+    "categories": []
+  },
+  {
+    "name": "Catalogue",
+    "curse_project_id": 459701,
+    "index_id": 23414,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/catalogue",
+    "categories": []
+  },
+  {
+    "name": "ExpandAbility",
+    "curse_project_id": 465066,
+    "index_id": 23478,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/expandability",
+    "categories": []
+  },
+  {
+    "name": "Applied Energistics 2 Wireless Terminals",
+    "curse_project_id": 459929,
+    "index_id": 23574,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2-wireless-terminals",
+    "categories": []
+  },
+  {
+    "name": "Suggestion Provider Fix",
+    "curse_project_id": 469647,
+    "index_id": 23591,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/suggestion-provider-fix",
+    "categories": []
+  },
+  {
+    "name": "Connectivity",
+    "curse_project_id": 470193,
+    "index_id": 23603,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/connectivity",
+    "categories": []
+  },
+  {
+    "name": "Diagonal Fences",
+    "curse_project_id": 458048,
+    "index_id": 23623,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/diagonal-fences",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Strongholds",
+    "curse_project_id": 465575,
+    "index_id": 23705,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-strongholds",
+    "categories": []
+  },
+  {
+    "name": "Custom Villager Trades",
+    "curse_project_id": 463402,
+    "index_id": 23768,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/custom-villager-trades-forge",
+    "categories": []
+  },
+  {
+    "name": "Measurements",
+    "curse_project_id": 478559,
+    "index_id": 24112,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/measurements",
+    "categories": []
+  },
+  {
+    "name": "Chipped",
+    "curse_project_id": 456956,
+    "index_id": 24278,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chipped",
+    "categories": []
+  },
+  {
+    "name": "UtilitiX",
+    "curse_project_id": 463703,
+    "index_id": 24471,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/utilitix",
+    "categories": []
+  },
+  {
+    "name": "Chunky",
+    "curse_project_id": 433175,
+    "index_id": 24569,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge",
+    "categories": []
+  },
+  {
+    "name": "MidnightLib",
+    "curse_project_id": 488090,
+    "index_id": 24749,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/midnightlib",
+    "categories": []
+  },
+  {
+    "name": "Explorer's Compass",
+    "curse_project_id": 491794,
+    "index_id": 24769,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/explorers-compass",
+    "categories": []
+  },
+  {
+    "name": "Smarter Farmers (farmers replant)",
+    "curse_project_id": 491290,
+    "index_id": 24859,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/smarter-farmers-farmers-replant",
+    "categories": []
+  },
+  {
+    "name": "Majrusz's Accessories",
+    "curse_project_id": 494475,
+    "index_id": 24888,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/majruszs-accessories",
+    "categories": []
+  },
+  {
+    "name": "Max Health Fix",
+    "curse_project_id": 492246,
+    "index_id": 24918,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/max-health-fix",
+    "categories": []
+  },
+  {
+    "name": "Puzzles Lib",
+    "curse_project_id": 495476,
+    "index_id": 24968,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/puzzles-lib",
+    "categories": []
+  },
+  {
+    "name": "Spawn Balance Utility",
+    "curse_project_id": 486753,
+    "index_id": 25027,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/spawn-balance-utility",
+    "categories": []
+  },
+  {
+    "name": "Biomancy",
+    "curse_project_id": 492939,
+    "index_id": 25154,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/biomancy",
+    "categories": []
+  },
+  {
+    "name": "More Axolotl Variants Mod",
+    "curse_project_id": 498797,
+    "index_id": 25262,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mavm",
+    "categories": []
+  },
+  {
+    "name": "Moonlight Lib",
+    "curse_project_id": 499980,
+    "index_id": 25315,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/selene",
+    "categories": []
+  },
+  {
+    "name": "Markdown Manual",
+    "curse_project_id": 502485,
+    "index_id": 26740,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/markdownmanual",
+    "categories": []
+  },
+  {
+    "name": "Traveler's Titles",
+    "curse_project_id": 504908,
+    "index_id": 26874,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-titles",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Dungeons",
+    "curse_project_id": 510089,
+    "index_id": 27327,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-dungeons",
+    "categories": []
+  },
+  {
+    "name": "Observable",
+    "curse_project_id": 509575,
+    "index_id": 27493,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/observable",
+    "categories": []
+  },
+  {
+    "name": "AllTheCompressed",
+    "curse_project_id": 514045,
+    "index_id": 27682,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/allthecompressed",
+    "categories": []
+  },
+  {
+    "name": "Compact Help Command",
+    "curse_project_id": 515753,
+    "index_id": 28057,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/compact-help-command",
+    "categories": []
+  },
+  {
+    "name": "Pylons",
+    "curse_project_id": 518211,
+    "index_id": 28112,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pylons",
+    "categories": []
+  },
+  {
+    "name": "Mythic Mounts",
+    "curse_project_id": 517650,
+    "index_id": 28119,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mythic-mounts",
+    "categories": []
+  },
+  {
+    "name": "Iceberg",
+    "curse_project_id": 520110,
+    "index_id": 28232,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iceberg",
+    "categories": []
+  },
+  {
+    "name": "Kambrik",
+    "curse_project_id": 455585,
+    "index_id": 28383,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kambrik",
+    "categories": []
+  },
+  {
+    "name": "JourneyMap Integration",
+    "curse_project_id": 525447,
+    "index_id": 28657,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap-integration",
+    "categories": []
+  },
+  {
+    "name": "Botany Pots Tiers",
+    "curse_project_id": 526754,
+    "index_id": 28687,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botany-pots-tiers",
+    "categories": []
+  },
+  {
+    "name": "Continuity",
+    "curse_project_id": 531351,
+    "index_id": 29133,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/continuity",
+    "categories": []
+  },
+  {
+    "name": "Balm",
+    "curse_project_id": 531761,
+    "index_id": 29151,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/balm",
+    "categories": []
+  },
+  {
+    "name": "oωo (owo-lib)",
+    "curse_project_id": 532610,
+    "index_id": 29369,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/owo-lib",
+    "categories": []
+  },
+  {
+    "name": "Library Ferret",
+    "curse_project_id": 522351,
+    "index_id": 29601,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/library-ferret-forge",
+    "categories": []
+  },
+  {
+    "name": "Universal Grid",
+    "curse_project_id": 536160,
+    "index_id": 29665,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/universal-grid",
+    "categories": []
+  },
+  {
+    "name": "Aquamirae 🧩",
+    "curse_project_id": 536254,
+    "index_id": 29687,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aquamirae",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Bridges",
+    "curse_project_id": 536660,
+    "index_id": 29792,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-bridges",
+    "categories": []
+  },
+  {
+    "name": "Ksyxis",
+    "curse_project_id": 537533,
+    "index_id": 29828,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ksyxis",
+    "categories": []
+  },
+  {
+    "name": "Sound Physics Remastered",
+    "curse_project_id": 535489,
+    "index_id": 29865,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+    "categories": []
+  },
+  {
+    "name": "Iglee's Library",
+    "curse_project_id": 541199,
+    "index_id": 30147,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iglee-library",
+    "categories": []
+  },
+  {
+    "name": "Better Mods Button",
+    "curse_project_id": 541584,
+    "index_id": 30182,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/better-mods-button",
+    "categories": []
+  },
+  {
+    "name": "Json Things",
+    "curse_project_id": 541617,
+    "index_id": 30256,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/json-things",
+    "categories": []
+  },
+  {
+    "name": "Enchanting Infuser",
+    "curse_project_id": 551151,
+    "index_id": 31197,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enchanting-infuser",
+    "categories": []
+  },
+  {
+    "name": "L_Ender 's Cataclysm",
+    "curse_project_id": 551586,
+    "index_id": 31201,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lendercataclysm",
+    "categories": []
+  },
+  {
+    "name": "Framework",
+    "curse_project_id": 549225,
+    "index_id": 31332,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/framework",
+    "categories": []
+  },
+  {
+    "name": "Too Fast",
+    "curse_project_id": 550678,
+    "index_id": 31360,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/too-fast",
+    "categories": []
+  },
+  {
+    "name": "Hostile Neural Networks",
+    "curse_project_id": 552574,
+    "index_id": 31379,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hostile-neural-networks",
+    "categories": []
+  },
+  {
+    "name": "Awesome Dungeon Ocean edition",
+    "curse_project_id": 533528,
+    "index_id": 31615,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/awesome-dungeon-edition-ocean-forge",
+    "categories": []
+  },
+  {
+    "name": "Responsive Shields",
+    "curse_project_id": 557556,
+    "index_id": 31645,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/responsive-shields",
+    "categories": []
+  },
+  {
+    "name": "Functional Storage",
+    "curse_project_id": 556861,
+    "index_id": 31900,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/functional-storage",
+    "categories": []
+  },
+  {
+    "name": "All The Compatibility",
+    "curse_project_id": 560350,
+    "index_id": 31935,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/all-the-compatibility",
+    "categories": []
+  },
+  {
+    "name": "Ars Elemental",
+    "curse_project_id": 561470,
+    "index_id": 31975,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-elemental",
+    "categories": []
+  },
+  {
+    "name": "Creeper Overhaul",
+    "curse_project_id": 561625,
+    "index_id": 31986,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul",
+    "categories": []
+  },
+  {
+    "name": "TerraBlender",
+    "curse_project_id": 563928,
+    "index_id": 32052,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terrablender",
+    "categories": []
+  },
+  {
+    "name": "AgriCraft Seed Fix",
+    "curse_project_id": 560962,
+    "index_id": 32290,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/agricraft-seed-fix",
+    "categories": []
+  },
+  {
+    "name": "[ETF] Entity Texture Features - [Fabric & Forge]",
+    "curse_project_id": 568563,
+    "index_id": 32308,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric",
+    "categories": []
+  },
+  {
+    "name": "Numismatic Overhaul",
+    "curse_project_id": 568316,
+    "index_id": 32344,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/numismatic-overhaul",
+    "categories": []
+  },
+  {
+    "name": "Thermal Extra",
+    "curse_project_id": 573674,
+    "index_id": 32535,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-extra",
+    "categories": []
+  },
+  {
+    "name": "Philip's Ruins",
+    "curse_project_id": 569737,
+    "index_id": 32547,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ruins",
+    "categories": []
+  },
+  {
+    "name": "Eating Animation",
+    "curse_project_id": 527023,
+    "index_id": 32548,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/eating-animation-forge",
+    "categories": []
+  },
+  {
+    "name": "LootJS: KubeJS Addon",
+    "curse_project_id": 570630,
+    "index_id": 32613,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lootjs",
+    "categories": []
+  },
+  {
+    "name": "Subterrestrial",
+    "curse_project_id": 575588,
+    "index_id": 33225,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/subterrestrial",
+    "categories": []
+  },
+  {
+    "name": "Ars Creo",
+    "curse_project_id": 575698,
+    "index_id": 33227,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-creo",
+    "categories": []
+  },
+  {
+    "name": "Dynamic Asset Generator",
+    "curse_project_id": 577096,
+    "index_id": 33257,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dynamic-asset-generator",
+    "categories": []
+  },
+  {
+    "name": "Hex Casting",
+    "curse_project_id": 569849,
+    "index_id": 33283,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hexcasting",
+    "categories": []
+  },
+  {
+    "name": "Excavated Variants",
+    "curse_project_id": 577411,
+    "index_id": 33297,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/excavated-variants",
+    "categories": []
+  },
+  {
+    "name": "Project Expansion",
+    "curse_project_id": 579177,
+    "index_id": 33389,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/project-expansion",
+    "categories": []
+  },
+  {
+    "name": "Crafting on a stick",
+    "curse_project_id": 577850,
+    "index_id": 33393,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/crafting-on-a-stick",
+    "categories": []
+  },
+  {
+    "name": "Quests Additions",
+    "curse_project_id": 580129,
+    "index_id": 33431,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/quests-additions",
+    "categories": []
+  },
+  {
+    "name": "Jade Addons",
+    "curse_project_id": 583345,
+    "index_id": 33603,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade-addons",
+    "categories": []
+  },
+  {
+    "name": "Cognition (Experience Obelisk)",
+    "curse_project_id": 579484,
+    "index_id": 33694,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cognition-mod",
+    "categories": []
+  },
+  {
+    "name": "Necronomicon API",
+    "curse_project_id": 586157,
+    "index_id": 34007,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/necronomicon",
+    "categories": []
+  },
+  {
+    "name": "Applied Mekanistics",
+    "curse_project_id": 574300,
+    "index_id": 34273,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/applied-mekanistics",
+    "categories": []
+  },
+  {
+    "name": "Incendium",
+    "curse_project_id": 591388,
+    "index_id": 34430,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/incendium",
+    "categories": []
+  },
+  {
+    "name": "Pehkui Resizer",
+    "curse_project_id": 596877,
+    "index_id": 34595,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pehkui-resizer",
+    "categories": []
+  },
+  {
+    "name": "PAUCAL",
+    "curse_project_id": 597824,
+    "index_id": 34603,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/paucal",
+    "categories": []
+  },
+  {
+    "name": "Eccentric Tome",
+    "curse_project_id": 597522,
+    "index_id": 34718,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/eccentric-tome",
+    "categories": []
+  },
+  {
+    "name": "Tinkers Integrations and Tweaks",
+    "curse_project_id": 602680,
+    "index_id": 34746,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tcintegrations",
+    "categories": []
+  },
+  {
+    "name": "AE2 Things",
+    "curse_project_id": 563800,
+    "index_id": 34956,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ae2-things-forge",
+    "categories": []
+  },
+  {
+    "name": "Applied Botanics Addon",
+    "curse_project_id": 610632,
+    "index_id": 35028,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/applied-botanics-addon",
+    "categories": []
+  },
+  {
+    "name": "Suggestion Tweaker",
+    "curse_project_id": 615242,
+    "index_id": 35115,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/suggestion-tweaker",
+    "categories": []
+  },
+  {
+    "name": "Better Villages",
+    "curse_project_id": 525480,
+    "index_id": 35218,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/better-village-forge",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Core",
+    "curse_project_id": 618298,
+    "index_id": 35260,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-core",
+    "categories": []
+  },
+  {
+    "name": "L2 Library",
+    "curse_project_id": 620203,
+    "index_id": 35325,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/l2library",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Storage",
+    "curse_project_id": 619320,
+    "index_id": 35381,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage",
+    "categories": []
+  },
+  {
+    "name": "MEGA Cells",
+    "curse_project_id": 622112,
+    "index_id": 35518,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mega-cells",
+    "categories": []
+  },
+  {
+    "name": "Log Begone",
+    "curse_project_id": 623560,
+    "index_id": 35704,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/log-begone",
+    "categories": []
+  },
+  {
+    "name": "ChoiceTheorem's Overhauled Village",
+    "curse_project_id": 623908,
+    "index_id": 35708,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/choicetheorems-overhauled-village",
+    "categories": []
+  },
+  {
+    "name": "Thermal Integration",
+    "curse_project_id": 626708,
+    "index_id": 35907,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermal-integration",
+    "categories": []
+  },
+  {
+    "name": "LDLib",
+    "curse_project_id": 626676,
+    "index_id": 35980,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ldlib",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Witch Huts",
+    "curse_project_id": 631401,
+    "index_id": 36214,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-witch-huts",
+    "categories": []
+  },
+  {
+    "name": "Ars Scalaes",
+    "curse_project_id": 630431,
+    "index_id": 36342,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-scalaes",
+    "categories": []
+  },
+  {
+    "name": "Smooth Boot (Reloaded)",
+    "curse_project_id": 633412,
+    "index_id": 36397,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/smooth-boot-reloaded",
+    "categories": []
+  },
+  {
+    "name": "Powah! (Rearchitected)",
+    "curse_project_id": 633483,
+    "index_id": 36401,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/powah-rearchitected",
+    "categories": []
+  },
+  {
+    "name": "MowLib",
+    "curse_project_id": 631455,
+    "index_id": 36405,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mowlib",
+    "categories": []
+  },
+  {
+    "name": "No Chat Reports",
+    "curse_project_id": null,
+    "index_id": 36511,
+    "url": "https://modrinth.com/mod/no-chat-reports",
+    "categories": []
+  },
+  {
+    "name": "EdivadLib",
+    "curse_project_id": 638508,
+    "index_id": 36730,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/edivadlib",
+    "categories": []
+  },
+  {
+    "name": "Obscure API 🧩",
+    "curse_project_id": 638417,
+    "index_id": 36742,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/obscure-api",
+    "categories": []
+  },
+  {
+    "name": "Immersive Paintings",
+    "curse_project_id": 639584,
+    "index_id": 36906,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immersive-paintings",
+    "categories": []
+  },
+  {
+    "name": "Grass Overhaul (Sod)",
+    "curse_project_id": 640973,
+    "index_id": 36958,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/grass-overhaul",
+    "categories": []
+  },
+  {
+    "name": "Better Combat [Fabric & Forge]",
+    "curse_project_id": 639842,
+    "index_id": 37181,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus",
+    "categories": []
+  },
+  {
+    "name": "NaNny (Fix NaN Health / Absorption)",
+    "curse_project_id": 634392,
+    "index_id": 37317,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/nanny",
+    "categories": []
+  },
+  {
+    "name": "Modonomicon",
+    "curse_project_id": 538392,
+    "index_id": 37390,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modonomicon",
+    "categories": []
+  },
+  {
+    "name": "Just Enough Immersive Multiblocks",
+    "curse_project_id": 634571,
+    "index_id": 37457,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/just-enough-immersive-multiblocks",
+    "categories": []
+  },
+  {
+    "name": "Ad Astra",
+    "curse_project_id": 635042,
+    "index_id": 37551,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ad-astra",
+    "categories": []
+  },
+  {
+    "name": "Keybind Fix",
+    "curse_project_id": 640307,
+    "index_id": 37712,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/keybind-fix",
+    "categories": []
+  },
+  {
+    "name": "Resourceful Lib",
+    "curse_project_id": 570073,
+    "index_id": 37747,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/resourceful-lib",
+    "categories": []
+  },
+  {
+    "name": "Gravitational Modulating Additional Unit",
+    "curse_project_id": 656136,
+    "index_id": 37760,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gravitational-modulating-additional-unit",
+    "categories": []
+  },
+  {
+    "name": "SmartBrainLib (Forge/Fabric/Quilt)",
+    "curse_project_id": 661293,
+    "index_id": 38015,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/smartbrainlib",
+    "categories": []
+  },
+  {
+    "name": "playerAnimator",
+    "curse_project_id": 658587,
+    "index_id": 38062,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/playeranimator",
+    "categories": []
+  },
+  {
+    "name": "GroovyModLoader (GML)",
+    "curse_project_id": 661517,
+    "index_id": 38115,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/gml",
+    "categories": []
+  },
+  {
+    "name": "Almost Unified",
+    "curse_project_id": 633823,
+    "index_id": 38160,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/almostunified",
+    "categories": []
+  },
+  {
+    "name": "Regions Unexplored",
+    "curse_project_id": 659110,
+    "index_id": 38264,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/regions-unexplored",
+    "categories": []
+  },
+  {
+    "name": "FLIB",
+    "curse_project_id": 661261,
+    "index_id": 38386,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/flib",
+    "categories": []
+  },
+  {
+    "name": "Create : Misc & Things",
+    "curse_project_id": 652202,
+    "index_id": 38402,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-misc-and-things",
+    "categories": []
+  },
+  {
+    "name": "XyCraft: World",
+    "curse_project_id": 653789,
+    "index_id": 38482,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xycraft-world",
+    "categories": []
+  },
+  {
+    "name": "XyCraft",
+    "curse_project_id": 653786,
+    "index_id": 38483,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xycraft",
+    "categories": []
+  },
+  {
+    "name": "YetAnotherConfigLib",
+    "curse_project_id": 667299,
+    "index_id": 38614,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yacl",
+    "categories": []
+  },
+  {
+    "name": "Saturn",
+    "curse_project_id": 670986,
+    "index_id": 38736,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/saturn",
+    "categories": []
+  },
+  {
+    "name": "MRU",
+    "curse_project_id": 669659,
+    "index_id": 38787,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mru",
+    "categories": []
+  },
+  {
+    "name": "Monster Plus",
+    "curse_project_id": 676418,
+    "index_id": 38802,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/monster-plus",
+    "categories": []
+  },
+  {
+    "name": "Loot Bundles",
+    "curse_project_id": 681802,
+    "index_id": 39053,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/loot-bundles",
+    "categories": []
+  },
+  {
+    "name": "MoreJS",
+    "curse_project_id": 666198,
+    "index_id": 39119,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/morejs",
+    "categories": []
+  },
+  {
+    "name": "Load My F***ing Tags",
+    "curse_project_id": 656346,
+    "index_id": 39327,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lmft",
+    "categories": []
+  },
+  {
+    "name": "Nyf's Spiders",
+    "curse_project_id": 686058,
+    "index_id": 39344,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/nyfs-spiders",
+    "categories": []
+  },
+  {
+    "name": "ImmediatelyFast",
+    "curse_project_id": 686911,
+    "index_id": 39373,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast",
+    "categories": []
+  },
+  {
+    "name": "Storage Labels",
+    "curse_project_id": 688223,
+    "index_id": 39424,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/labels",
+    "categories": []
+  },
+  {
+    "name": "Dave's Potioneering",
+    "curse_project_id": 639653,
+    "index_id": 39492,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/daves-potioneering",
+    "categories": []
+  },
+  {
+    "name": "Create: Enchantment Industry",
+    "curse_project_id": 688768,
+    "index_id": 39507,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Ocean Monuments",
+    "curse_project_id": 689238,
+    "index_id": 39514,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-ocean-monuments",
+    "categories": []
+  },
+  {
+    "name": "Packet Fixer",
+    "curse_project_id": 689467,
+    "index_id": 39585,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/packet-fixer",
+    "categories": []
+  },
+  {
+    "name": "Modular Golems",
+    "curse_project_id": 690937,
+    "index_id": 39639,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modulargolems",
+    "categories": []
+  },
+  {
+    "name": "Generator Galore",
+    "curse_project_id": 691049,
+    "index_id": 39666,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/generatorgalore",
+    "categories": []
+  },
+  {
+    "name": "CorgiLib",
+    "curse_project_id": 693313,
+    "index_id": 39707,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/corgilib",
+    "categories": []
+  },
+  {
+    "name": "Eureka! Ships! for Valkyrien Skies (Forge/Fabric)",
+    "curse_project_id": 654384,
+    "index_id": 39872,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/eureka-ships",
+    "categories": []
+  },
+  {
+    "name": "Biome Spawn Point",
+    "curse_project_id": 695238,
+    "index_id": 39914,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/biome-spawn-point",
+    "categories": []
+  },
+  {
+    "name": "Fast Scrolling",
+    "curse_project_id": 701019,
+    "index_id": 40131,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fast-scrolling",
+    "categories": []
+  },
+  {
+    "name": "Visuality: Reforged",
+    "curse_project_id": 704256,
+    "index_id": 40184,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/visuality-reforged",
+    "categories": []
+  },
+  {
+    "name": "Botarium",
+    "curse_project_id": 704113,
+    "index_id": 40264,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botarium",
+    "categories": []
+  },
+  {
+    "name": "Boat Break Fix [Neo/Forge/Fabric/Quilt]",
+    "curse_project_id": 709585,
+    "index_id": 40306,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/boat-break-fix",
+    "categories": []
+  },
+  {
+    "name": "Geophilic – Vanilla Biome Overhauls",
+    "curse_project_id": 711216,
+    "index_id": 40360,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/geophilic",
+    "categories": []
+  },
+  {
+    "name": "More Axolotl Variants API",
+    "curse_project_id": 709964,
+    "index_id": 40362,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mavapi",
+    "categories": []
+  },
+  {
+    "name": "SebastrnLib",
+    "curse_project_id": 709936,
+    "index_id": 40367,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sebastrnlib",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Levelling Addon",
+    "curse_project_id": 709416,
+    "index_id": 40371,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-levelling-addon",
+    "categories": []
+  },
+  {
+    "name": "Resourceful Config",
+    "curse_project_id": 714059,
+    "index_id": 40446,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/resourceful-config",
+    "categories": []
+  },
+  {
+    "name": "Potion Blender",
+    "curse_project_id": 697859,
+    "index_id": 40536,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/potion-blender",
+    "categories": []
+  },
+  {
+    "name": "Ad Astra: Giselle Addon",
+    "curse_project_id": 714958,
+    "index_id": 40733,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ad-astra-giselle-addon",
+    "categories": []
+  },
+  {
+    "name": "Tarot Cards",
+    "curse_project_id": 670535,
+    "index_id": 41280,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tarot-cards",
+    "categories": []
+  },
+  {
+    "name": "ModernFix",
+    "curse_project_id": 790626,
+    "index_id": 41292,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modernfix",
+    "categories": []
+  },
+  {
+    "name": "Thermal Systeams",
+    "curse_project_id": 693382,
+    "index_id": 41441,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/systeams",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' JSON Things",
+    "curse_project_id": 811436,
+    "index_id": 41695,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-things-json",
+    "categories": []
+  },
+  {
+    "name": "AzureLib",
+    "curse_project_id": 817423,
+    "index_id": 41755,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/azurelib",
+    "categories": []
+  },
+  {
+    "name": "VillagersPlus",
+    "curse_project_id": 809542,
+    "index_id": 41778,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/villagersplus",
+    "categories": []
+  },
+  {
+    "name": "MoreIotas",
+    "curse_project_id": 824728,
+    "index_id": 42154,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/moreiotas",
+    "categories": []
+  },
+  {
+    "name": "PowerfulJS",
+    "curse_project_id": 819845,
+    "index_id": 42182,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/powerfuljs",
+    "categories": []
+  },
+  {
+    "name": "Hexal",
+    "curse_project_id": 824725,
+    "index_id": 42237,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hexal",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Nether Fortresses",
+    "curse_project_id": 817651,
+    "index_id": 42376,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-nether-fortresses",
+    "categories": []
+  },
+  {
+    "name": "Dimensional Sync Fixes",
+    "curse_project_id": 829521,
+    "index_id": 42423,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dimensional-sync-fixes",
+    "categories": []
+  },
+  {
+    "name": "Structure Essentials",
+    "curse_project_id": 832882,
+    "index_id": 42618,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/structure-essentials-forge-fabric",
+    "categories": []
+  },
+  {
+    "name": "Time in a bottle Curio Support",
+    "curse_project_id": 835981,
+    "index_id": 42892,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/time-in-a-bottle-curio-support",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Advanced Generators",
+    "curse_project_id": 844063,
+    "index_id": 43278,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-advancedgenerators",
+    "categories": []
+  },
+  {
+    "name": "[EMF] Entity Model Features [Fabric & Forge]",
+    "curse_project_id": 844662,
+    "index_id": 43344,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/entity-model-features",
+    "categories": []
+  },
+  {
+    "name": "Athena",
+    "curse_project_id": 841890,
+    "index_id": 43599,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/athena",
+    "categories": []
+  },
+  {
+    "name": "Neruina - Ticking Entity Fixer",
+    "curse_project_id": 851046,
+    "index_id": 43659,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/neruina",
+    "categories": []
+  },
+  {
+    "name": "Passive Skill Trees",
+    "curse_project_id": 850298,
+    "index_id": 43672,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/passive-skill-tree",
+    "categories": []
+  },
+  {
+    "name": "Transmog",
+    "curse_project_id": 848032,
+    "index_id": 43812,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/transmog",
+    "categories": []
+  },
+  {
+    "name": "Ars Artifice",
+    "curse_project_id": 854169,
+    "index_id": 43827,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-artifice",
+    "categories": []
+  },
+  {
+    "name": "Bigger Better End Cities",
+    "curse_project_id": 854786,
+    "index_id": 43871,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bigger-better-end-cities",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Thinking",
+    "curse_project_id": 850772,
+    "index_id": 43896,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-thinking",
+    "categories": []
+  },
+  {
+    "name": "Deep Aether",
+    "curse_project_id": 852465,
+    "index_id": 43917,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/deep-aether",
+    "categories": []
+  },
+  {
+    "name": "Clean Tooltips",
+    "curse_project_id": 855017,
+    "index_id": 43928,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/clean-tooltips",
+    "categories": []
+  },
+  {
+    "name": "Iron's Spells 'n Spellbooks",
+    "curse_project_id": 855414,
+    "index_id": 43977,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks",
+    "categories": []
+  },
+  {
+    "name": "Cristel Lib",
+    "curse_project_id": 856996,
+    "index_id": 43993,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cristel-lib",
+    "categories": []
+  },
+  {
+    "name": "Searchables",
+    "curse_project_id": 858542,
+    "index_id": 44111,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/searchables",
+    "categories": []
+  },
+  {
+    "name": "Colorful Hearts",
+    "curse_project_id": 854213,
+    "index_id": 44191,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/colorful-hearts",
+    "categories": []
+  },
+  {
+    "name": "Realm RPG: Pots & Mimics",
+    "curse_project_id": 868333,
+    "index_id": 44772,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pots-and-mimics-rpg",
+    "categories": []
+  },
+  {
+    "name": "Trenzalore",
+    "curse_project_id": 870210,
+    "index_id": 44876,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/trenzalore",
+    "categories": []
+  },
+  {
+    "name": "TrimsEffects - 2.1 NOW AVAILABLE!",
+    "curse_project_id": 870275,
+    "index_id": 44930,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/trimseffects",
+    "categories": []
+  },
+  {
+    "name": "Photon",
+    "curse_project_id": 871522,
+    "index_id": 44934,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/photon",
+    "categories": []
+  },
+  {
+    "name": "Celestisynth: Wishes and Hells",
+    "curse_project_id": 872712,
+    "index_id": 44980,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/celestisynth",
+    "categories": []
+  },
+  {
+    "name": "Thermaloot",
+    "curse_project_id": 873446,
+    "index_id": 45033,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/thermaloot",
+    "categories": []
+  },
+  {
+    "name": "Centrifuge Tiers: Reproduced",
+    "curse_project_id": 872232,
+    "index_id": 45157,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/centrifuge-tiers-reproduced",
+    "categories": []
+  },
+  {
+    "name": "RS: Crafting Monitor in Grid",
+    "curse_project_id": 865533,
+    "index_id": 45189,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rs-crafting-monitor-in-grid",
+    "categories": []
+  },
+  {
+    "name": "Fusion (Connected Textures)",
+    "curse_project_id": 854949,
+    "index_id": 45224,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fusion-connected-textures",
+    "categories": []
+  },
+  {
+    "name": "Iron Ender Chests",
+    "curse_project_id": 881026,
+    "index_id": 45414,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iron-ender-chests",
+    "categories": []
+  },
+  {
+    "name": "AeroBlender",
+    "curse_project_id": 879879,
+    "index_id": 45456,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aeroblender",
+    "categories": []
+  },
+  {
+    "name": "The Aether: Redux",
+    "curse_project_id": 867237,
+    "index_id": 45526,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether-redux",
+    "categories": []
+  },
+  {
+    "name": "Forgified Fabric API",
+    "curse_project_id": 889079,
+    "index_id": 45869,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api",
+    "categories": []
+  },
+  {
+    "name": "FTB XMod Compat",
+    "curse_project_id": 889915,
+    "index_id": 45936,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat",
+    "categories": []
+  },
+  {
+    "name": "Just Enough Archaeology",
+    "curse_project_id": 890755,
+    "index_id": 46014,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/just-enough-archaeology",
+    "categories": []
+  },
+  {
+    "name": "Time in a Bottle",
+    "curse_project_id": 895919,
+    "index_id": 46256,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/time-in-a-bottle",
+    "categories": []
+  },
+  {
+    "name": "Apothic Attributes",
+    "curse_project_id": 898963,
+    "index_id": 46442,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apothic-attributes",
+    "categories": []
+  },
+  {
+    "name": "Just Enough Mekanism Multiblocks",
+    "curse_project_id": 898746,
+    "index_id": 46451,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/just-enough-mekanism-multiblocks",
+    "categories": []
+  },
+  {
+    "name": "Sinytra Connector",
+    "curse_project_id": 890127,
+    "index_id": 46531,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sinytra-connector",
+    "categories": []
+  },
+  {
+    "name": "TownTalk",
+    "curse_project_id": 900364,
+    "index_id": 46548,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/towntalk",
+    "categories": []
+  },
+  {
+    "name": "Ars Ocultas",
+    "curse_project_id": 907843,
+    "index_id": 47077,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-ocultas",
+    "categories": []
+  },
+  {
+    "name": "Embeddium",
+    "curse_project_id": 908741,
+    "index_id": 47227,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/embeddium",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Jungle Temples",
+    "curse_project_id": 897669,
+    "index_id": 47321,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-jungle-temples",
+    "categories": []
+  },
+  {
+    "name": "AE2 QoL Recipes",
+    "curse_project_id": 907026,
+    "index_id": 47396,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ae2-qol-recipes",
+    "categories": []
+  },
+  {
+    "name": "FTB Quests Optimizer",
+    "curse_project_id": 912469,
+    "index_id": 47451,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-optimizer",
+    "categories": []
+  },
+  {
+    "name": "Tome of Blood: Rebirth",
+    "curse_project_id": 911546,
+    "index_id": 47469,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tome-of-blood-rebirth",
+    "categories": []
+  },
+  {
+    "name": "Refined Wireless Upgrades",
+    "curse_project_id": 897173,
+    "index_id": 47471,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/refined-wireless-upgrades",
+    "categories": []
+  },
+  {
+    "name": "NuclearCraft: Neoteric",
+    "curse_project_id": 840010,
+    "index_id": 47474,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/nuclearcraft-neoteric",
+    "categories": []
+  },
+  {
+    "name": "Achievements Optimizer",
+    "curse_project_id": 912788,
+    "index_id": 47479,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/achievements-optimizer",
+    "categories": []
+  },
+  {
+    "name": "KubeJS EnderIO",
+    "curse_project_id": 910379,
+    "index_id": 47485,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio",
+    "categories": []
+  },
+  {
+    "name": "Sparse Structures",
+    "curse_project_id": 911437,
+    "index_id": 47512,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sparse-structures",
+    "categories": []
+  },
+  {
+    "name": "Iron's Spells' Recipe Additions (Discontinued)",
+    "curse_project_id": 911386,
+    "index_id": 47586,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/irons-recipe-additions",
+    "categories": []
+  },
+  {
+    "name": "Connector Extras",
+    "curse_project_id": 913445,
+    "index_id": 47661,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/connector-extras",
+    "categories": []
+  },
+  {
+    "name": "Clean Swing Through Grass",
+    "curse_project_id": 915308,
+    "index_id": 47687,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/clean-swing-through-grass",
+    "categories": []
+  },
+  {
+    "name": "Bank Storage",
+    "curse_project_id": 916710,
+    "index_id": 47841,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bank-storage",
+    "categories": []
+  },
+  {
+    "name": "Euphoria Patches",
+    "curse_project_id": 915902,
+    "index_id": 47857,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/euphoria-patches",
+    "categories": []
+  },
+  {
+    "name": "Realm RPG: Fallen Adventurers",
+    "curse_project_id": 916895,
+    "index_id": 47905,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/realm-rpg-fallen-adventurers",
+    "categories": []
+  },
+  {
+    "name": "ShatterLib | OctoLib",
+    "curse_project_id": 916747,
+    "index_id": 47945,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/shatterbyte-lib",
+    "categories": []
+  },
+  {
+    "name": "XyCraft: Machines",
+    "curse_project_id": 653791,
+    "index_id": 47947,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xycraft-machines",
+    "categories": []
+  },
+  {
+    "name": "Enderman Overhaul",
+    "curse_project_id": 574409,
+    "index_id": 48130,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enderman-overhaul",
+    "categories": []
+  },
+  {
+    "name": "CERBON's Better Beacons [Forge | Fabric | NeoForge]",
+    "curse_project_id": 921066,
+    "index_id": 48208,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cerbons-better-beacons",
+    "categories": []
+  },
+  {
+    "name": "Alex's Caves",
+    "curse_project_id": 924854,
+    "index_id": 48376,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves",
+    "categories": []
+  },
+  {
+    "name": "Apotheotic Additions",
+    "curse_project_id": 924640,
+    "index_id": 48393,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apotheotic-additions",
+    "categories": []
+  },
+  {
+    "name": "Sound​s",
+    "curse_project_id": 925889,
+    "index_id": 50683,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sound",
+    "categories": []
+  },
+  {
+    "name": "TACT - Tiny Alex's Caves Tweaks",
+    "curse_project_id": 926263,
+    "index_id": 52267,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tact",
+    "categories": []
+  },
+  {
+    "name": "All the Wizard Gear",
+    "curse_project_id": 927064,
+    "index_id": 52289,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/all-the-wizard-gear",
+    "categories": []
+  },
+  {
+    "name": "Zume",
+    "curse_project_id": 927564,
+    "index_id": 52290,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/zume",
+    "categories": []
+  },
+  {
+    "name": "(Sodium) Chloride",
+    "curse_project_id": 931925,
+    "index_id": 52541,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/chloride",
+    "categories": []
+  },
+  {
+    "name": "Lithostitched",
+    "curse_project_id": 936015,
+    "index_id": 52807,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lithostitched",
+    "categories": []
+  },
+  {
+    "name": "Melody",
+    "curse_project_id": 938643,
+    "index_id": 52922,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/melody",
+    "categories": []
+  },
+  {
+    "name": "Refined Polymorphism",
+    "curse_project_id": 943086,
+    "index_id": 53215,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/refined-polymorphism",
+    "categories": []
+  },
+  {
+    "name": "Polymorphic Energistics",
+    "curse_project_id": 941096,
+    "index_id": 53302,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/polymorphic-energistics",
+    "categories": []
+  },
+  {
+    "name": "Relics: Alex's Mobs Compat",
+    "curse_project_id": 944203,
+    "index_id": 53369,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ram-compat",
+    "categories": []
+  },
+  {
+    "name": "FTB Filter System",
+    "curse_project_id": 943925,
+    "index_id": 53559,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system",
+    "categories": []
+  },
+  {
+    "name": "Botania Editor",
+    "curse_project_id": 949058,
+    "index_id": 53752,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/botania-editor",
+    "categories": []
+  },
+  {
+    "name": "BadOptimizations",
+    "curse_project_id": 949555,
+    "index_id": 53853,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/badoptimizations",
+    "categories": []
+  },
+  {
+    "name": "Item Production Lib",
+    "curse_project_id": 950401,
+    "index_id": 53917,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/item-production-lib",
+    "categories": []
+  },
+  {
+    "name": "Create: Interactive",
+    "curse_project_id": 925913,
+    "index_id": 54148,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-interactive",
+    "categories": []
+  },
+  {
+    "name": "GlitchCore",
+    "curse_project_id": 955399,
+    "index_id": 54231,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/glitchcore",
+    "categories": []
+  },
+  {
+    "name": "CERBON's API [Forge | Fabric | NeoForge]",
+    "curse_project_id": 955605,
+    "index_id": 54244,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cerbons-api",
+    "categories": []
+  },
+  {
+    "name": "Glodium",
+    "curse_project_id": 957920,
+    "index_id": 54457,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/glodium",
+    "categories": []
+  },
+  {
+    "name": "Applied Flux",
+    "curse_project_id": 965012,
+    "index_id": 54923,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/applied-flux",
+    "categories": []
+  },
+  {
+    "name": "Oh The Trees You'll Grow",
+    "curse_project_id": 962544,
+    "index_id": 55004,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oh-the-trees-youll-grow",
+    "categories": []
+  },
+  {
+    "name": "Apotheosis Modern Ragnarok: Zero",
+    "curse_project_id": 966582,
+    "index_id": 55172,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis-modern-ragnarok",
+    "categories": []
+  },
+  {
+    "name": "Zeta",
+    "curse_project_id": 968868,
+    "index_id": 55483,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/zeta",
+    "categories": []
+  },
+  {
+    "name": "Amendments",
+    "curse_project_id": 896746,
+    "index_id": 55742,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/amendments",
+    "categories": []
+  },
+  {
+    "name": "Mobtimizations - Entity Performance Fixes",
+    "curse_project_id": 974401,
+    "index_id": 55758,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mobtimizations",
+    "categories": []
+  },
+  {
+    "name": "Create: Copycats+",
+    "curse_project_id": 968398,
+    "index_id": 55831,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/copycats",
+    "categories": []
+  },
+  {
+    "name": "Composite Material",
+    "curse_project_id": 982540,
+    "index_id": 55985,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/composite-material",
+    "categories": []
+  },
+  {
+    "name": "Great Scrollable Tooltips",
+    "curse_project_id": 982671,
+    "index_id": 56121,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/great-scrollable-tooltips",
+    "categories": []
+  },
+  {
+    "name": "Passive Skill Tree Additions",
+    "curse_project_id": 977754,
+    "index_id": 56541,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/passive-skill-tree-additions",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Cardboard Tooltip",
+    "curse_project_id": 975586,
+    "index_id": 56612,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-cardboard-tooltip",
+    "categories": []
+  },
+  {
+    "name": "TConJEI",
+    "curse_project_id": 974154,
+    "index_id": 56805,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tconjei",
+    "categories": []
+  },
+  {
+    "name": "Ancient Reforging",
+    "curse_project_id": 985468,
+    "index_id": 57021,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ancient-reforging",
+    "categories": []
+  },
+  {
+    "name": "Better Combat x Apotheosis Compat",
+    "curse_project_id": 986982,
+    "index_id": 57117,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apothic-combat",
+    "categories": []
+  },
+  {
+    "name": "Relics: Alex's Caves Compat",
+    "curse_project_id": 985226,
+    "index_id": 57680,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rac-compat",
+    "categories": []
+  },
+  {
+    "name": "Lionfish API",
+    "curse_project_id": 1001614,
+    "index_id": 58219,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lionfish-api",
+    "categories": []
+  },
+  {
+    "name": "Fzzy Config",
+    "curse_project_id": 1005914,
+    "index_id": 58750,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fzzy-config",
+    "categories": []
+  },
+  {
+    "name": "Create: Structures Arise",
+    "curse_project_id": 1010066,
+    "index_id": 58920,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-structures-arise",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Better Mineshafts",
+    "curse_project_id": 373591,
+    "index_id": 59334,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge",
+    "categories": []
+  },
+  {
+    "name": "Extended Crafting: Expanded",
+    "curse_project_id": 1017786,
+    "index_id": 59511,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extended-crafting-expanded",
+    "categories": []
+  },
+  {
+    "name": "Not Enough Glyphs",
+    "curse_project_id": 1023517,
+    "index_id": 59748,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-glyphs",
+    "categories": []
+  },
+  {
+    "name": "[TaCZ] Timeless and Classics Zero Guns",
+    "curse_project_id": 1028108,
+    "index_id": 60057,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Extras",
+    "curse_project_id": 1026040,
+    "index_id": 60062,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-extras",
+    "categories": []
+  },
+  {
+    "name": "Enigmatic Addons",
+    "curse_project_id": 1030121,
+    "index_id": 60326,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enigmatic-addons",
+    "categories": []
+  },
+  {
+    "name": "FastBoot",
+    "curse_project_id": 1030285,
+    "index_id": 60360,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fastboot",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Turrets & Fences",
+    "curse_project_id": 1031448,
+    "index_id": 60375,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-turrets-fences",
+    "categories": []
+  },
+  {
+    "name": "OpenComputers II: Reimagined",
+    "curse_project_id": 1037738,
+    "index_id": 60857,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oc2r",
+    "categories": []
+  },
+  {
+    "name": "[Deprecated] Curios Compat Layer for Accessories",
+    "curse_project_id": 1005683,
+    "index_id": 61026,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/accessories-cc-layer",
+    "categories": []
+  },
+  {
+    "name": "[Deprecated] Trinkets Compat Layer for Accessories",
+    "curse_project_id": 1005680,
+    "index_id": 61027,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/accessories-tc-layer",
+    "categories": []
+  },
+  {
+    "name": "Accessories",
+    "curse_project_id": 938917,
+    "index_id": 61123,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/accessories",
+    "categories": []
+  },
+  {
+    "name": "Inline",
+    "curse_project_id": 971167,
+    "index_id": 61499,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/inline",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Lasers",
+    "curse_project_id": 1060096,
+    "index_id": 61882,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-lasers",
+    "categories": []
+  },
+  {
+    "name": "Create Contraption Terminals",
+    "curse_project_id": 1059879,
+    "index_id": 61923,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-contraption-terminals",
+    "categories": []
+  },
+  {
+    "name": "Tinker and Better Combat",
+    "curse_project_id": 1061728,
+    "index_id": 62053,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinker-and-better-combat",
+    "categories": []
+  },
+  {
+    "name": "MrCrayfish's Furniture Mod: Refurbished",
+    "curse_project_id": 897116,
+    "index_id": 62415,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture",
+    "categories": []
+  },
+  {
+    "name": "Stardew Fishing",
+    "curse_project_id": 1066037,
+    "index_id": 62438,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/stardew-fishing",
+    "categories": []
+  },
+  {
+    "name": "Create Thermal Compat",
+    "curse_project_id": 1070007,
+    "index_id": 62814,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-thermal-compat",
+    "categories": []
+  },
+  {
+    "name": "Oh The Biomes We've Gone",
+    "curse_project_id": 1070751,
+    "index_id": 62833,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone",
+    "categories": []
+  },
+  {
+    "name": "Champions Unofficial",
+    "curse_project_id": 1074990,
+    "index_id": 63136,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/champions-unofficial",
+    "categories": []
+  },
+  {
+    "name": "Terraria Structures",
+    "curse_project_id": 1071663,
+    "index_id": 63187,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terraria-structures",
+    "categories": []
+  },
+  {
+    "name": "Terramity",
+    "curse_project_id": 1084134,
+    "index_id": 63899,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/terramity",
+    "categories": []
+  },
+  {
+    "name": "More Industrial Foregoing Addons (MIFA)",
+    "curse_project_id": 1086142,
+    "index_id": 63939,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mifa",
+    "categories": []
+  },
+  {
+    "name": "Structure Layout Optimizer",
+    "curse_project_id": 1087831,
+    "index_id": 64278,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/structure-layout-optimizer",
+    "categories": []
+  },
+  {
+    "name": "Elite X Quality Guns (TACZ)",
+    "curse_project_id": 1084662,
+    "index_id": 64472,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/elite-x-quality-guns",
+    "categories": []
+  },
+  {
+    "name": "Aether Lootr Compat",
+    "curse_project_id": 1091889,
+    "index_id": 64668,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether-lootr-compat",
+    "categories": []
+  },
+  {
+    "name": "All The Arcanist Gear",
+    "curse_project_id": 1094032,
+    "index_id": 64786,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/all-the-arcanist-gear",
+    "categories": []
+  },
+  {
+    "name": "Reliquified Artifacts",
+    "curse_project_id": 1100379,
+    "index_id": 65438,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/reliquified-artifacts",
+    "categories": []
+  },
+  {
+    "name": "TxniLib",
+    "curse_project_id": 1104882,
+    "index_id": 65992,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/txnilib",
+    "categories": []
+  },
+  {
+    "name": "The Afterdark",
+    "curse_project_id": 1110531,
+    "index_id": 66134,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/the-afterdark",
+    "categories": []
+  },
+  {
+    "name": "Exclusions Lib",
+    "curse_project_id": 1108052,
+    "index_id": 66143,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/exclusions-lib",
+    "categories": []
+  },
+  {
+    "name": "Sanguine Neural Networks [Hostile Neural Networks Addon]",
+    "curse_project_id": 1111092,
+    "index_id": 66164,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sanguine-neural-networks",
+    "categories": []
+  },
+  {
+    "name": "YUNG's Cave Biomes",
+    "curse_project_id": 1111586,
+    "index_id": 66402,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yungs-cave-biomes",
+    "categories": []
+  },
+  {
+    "name": "Subtle Effects",
+    "curse_project_id": 1023913,
+    "index_id": 66660,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/subtle-effects",
+    "categories": []
+  },
+  {
+    "name": "Almanac Lib",
+    "curse_project_id": 1115285,
+    "index_id": 66665,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/almanac-lib",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Covers",
+    "curse_project_id": 1119874,
+    "index_id": 66829,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-covers",
+    "categories": []
+  },
+  {
+    "name": "Particle Effects",
+    "curse_project_id": 1120746,
+    "index_id": 66982,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/particle-effects",
+    "categories": []
+  },
+  {
+    "name": "Save My Shaky Network",
+    "curse_project_id": 1129397,
+    "index_id": 68028,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/smsn",
+    "categories": []
+  },
+  {
+    "name": "Hex-Ars Linker",
+    "curse_project_id": 1134295,
+    "index_id": 68040,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hex-ars-linker",
+    "categories": []
+  },
+  {
+    "name": "Flerovium",
+    "curse_project_id": 1142875,
+    "index_id": 68467,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/flerovium",
+    "categories": []
+  },
+  {
+    "name": "Dandi2k8's Ad Extendra",
+    "curse_project_id": 1144277,
+    "index_id": 68712,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/dandi2k8s-ad-extendra",
+    "categories": []
+  },
+  {
+    "name": "Esoteric Reforging",
+    "curse_project_id": 1150370,
+    "index_id": 69153,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/esoteric-reforging-forge",
+    "categories": []
+  },
+  {
+    "name": "AE2 MEGA Things",
+    "curse_project_id": 1150075,
+    "index_id": 69205,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ae2-mega-things",
+    "categories": []
+  },
+  {
+    "name": "Curvy Pipes",
+    "curse_project_id": 1151126,
+    "index_id": 69212,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/curvy-pipes",
+    "categories": []
+  },
+  {
+    "name": "Refined Storage Fixed",
+    "curse_project_id": 1158488,
+    "index_id": 69692,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/refined-storage-fixed",
+    "categories": []
+  },
+  {
+    "name": "FTB Chunks - Modded Support",
+    "curse_project_id": 1160650,
+    "index_id": 69928,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-recoloured",
+    "categories": []
+  },
+  {
+    "name": "Industrial Foregoing: Extra Upgrades",
+    "curse_project_id": 1161049,
+    "index_id": 69937,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing-extra-upgrades",
+    "categories": []
+  },
+  {
+    "name": "Compact Mekanism Machines",
+    "curse_project_id": 1161015,
+    "index_id": 70004,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/compact-mekanism-machines",
+    "categories": []
+  },
+  {
+    "name": "Extra Hostile Neural Networks",
+    "curse_project_id": 1162278,
+    "index_id": 70040,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extra-hostile-neural-networks",
+    "categories": []
+  },
+  {
+    "name": "Ad Astra: Per Spatium",
+    "curse_project_id": 1164846,
+    "index_id": 70300,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/perspatium",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Storage in Motion",
+    "curse_project_id": 1166930,
+    "index_id": 70398,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-in-motion",
+    "categories": []
+  },
+  {
+    "name": "UnChipped",
+    "curse_project_id": 1167936,
+    "index_id": 70586,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/unchipped",
+    "categories": []
+  },
+  {
+    "name": "Mekanism Upgrades: Reborn",
+    "curse_project_id": 1171619,
+    "index_id": 70712,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekanism-upgrades-reborn",
+    "categories": []
+  },
+  {
+    "name": "GuideME",
+    "curse_project_id": 1173950,
+    "index_id": 71382,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/guideme",
+    "categories": []
+  },
+  {
+    "name": "JasonConfig",
+    "curse_project_id": 1186372,
+    "index_id": 71717,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jsconfig",
+    "categories": []
+  },
+  {
+    "name": "Demi's Enigmatic Dice",
+    "curse_project_id": 1188372,
+    "index_id": 71937,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/demis-enigmatic-dice",
+    "categories": []
+  },
+  {
+    "name": "Ars Botania",
+    "curse_project_id": 1194681,
+    "index_id": 72365,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ars-botania",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Backpack Allthemodium Tier",
+    "curse_project_id": 1198838,
+    "index_id": 72720,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpack-allthemodium-tier",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Storage Allthemodium tier",
+    "curse_project_id": 1200165,
+    "index_id": 72721,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-allthemodium-tier",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Compatibility",
+    "curse_project_id": 1201964,
+    "index_id": 73147,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-compatibility",
+    "categories": []
+  },
+  {
+    "name": "Advanced Loot Info (ALI)",
+    "curse_project_id": 1205426,
+    "index_id": 73148,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/advanced-loot-info",
+    "categories": []
+  },
+  {
+    "name": "MoreMekaSuitModules",
+    "curse_project_id": 1205682,
+    "index_id": 73192,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/moremekasuitmodules",
+    "categories": []
+  },
+  {
+    "name": "EtST Lib",
+    "curse_project_id": 1206379,
+    "index_id": 73262,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/etst-lib",
+    "categories": []
+  },
+  {
+    "name": "TCompat [Tinker's Construct Addon]",
+    "curse_project_id": 1207646,
+    "index_id": 73436,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tcompat-tinkers-construct-addon",
+    "categories": []
+  },
+  {
+    "name": "Jade VS",
+    "curse_project_id": 1209806,
+    "index_id": 73499,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/jade-vs",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Jewelry",
+    "curse_project_id": 1191965,
+    "index_id": 73967,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-jewelry",
+    "categories": []
+  },
+  {
+    "name": "Create Better FPS",
+    "curse_project_id": 1217518,
+    "index_id": 74041,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/create-better-fps",
+    "categories": []
+  },
+  {
+    "name": "Particular ✨ Reforged",
+    "curse_project_id": 1219053,
+    "index_id": 74081,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/particular-reforged",
+    "categories": []
+  },
+  {
+    "name": "TaCZ Ammo Query",
+    "curse_project_id": 1223006,
+    "index_id": 74605,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tacz-ammo-query",
+    "categories": []
+  },
+  {
+    "name": "Crazy AE2 Addons",
+    "curse_project_id": 1223804,
+    "index_id": 74725,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/crazy-ae2-addons",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Storage Create Integration",
+    "curse_project_id": 1226755,
+    "index_id": 75064,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration",
+    "categories": []
+  },
+  {
+    "name": "Portable blueprints",
+    "curse_project_id": 1231499,
+    "index_id": 75165,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/portable-blueprints",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Backpacks Create Integration",
+    "curse_project_id": 1238567,
+    "index_id": 75918,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration",
+    "categories": []
+  },
+  {
+    "name": "Easy Auto Cycler",
+    "curse_project_id": 1242344,
+    "index_id": 76279,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/easy-auto-cycler",
+    "categories": []
+  },
+  {
+    "name": "FastEvent",
+    "curse_project_id": 1249053,
+    "index_id": 76742,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fast-event",
+    "categories": []
+  },
+  {
+    "name": "Cerulean",
+    "curse_project_id": 1204890,
+    "index_id": 77350,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cerulean",
+    "categories": []
+  },
+  {
+    "name": "Event Wrapper",
+    "curse_project_id": 1256971,
+    "index_id": 78238,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/event-wrapper",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Jewelry EX",
+    "curse_project_id": 1268977,
+    "index_id": 78525,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-jewelry-ex",
+    "categories": []
+  },
+  {
+    "name": "More Sound",
+    "curse_project_id": 1269340,
+    "index_id": 78550,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/more-sound",
+    "categories": []
+  },
+  {
+    "name": "More Relics",
+    "curse_project_id": 1269280,
+    "index_id": 78570,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/more-relics",
+    "categories": []
+  },
+  {
+    "name": "Extrabotany: Reburn",
+    "curse_project_id": 1271869,
+    "index_id": 78646,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extrabotany-reburn",
+    "categories": []
+  },
+  {
+    "name": "Enigmatic Legacy Tweak",
+    "curse_project_id": 1271769,
+    "index_id": 78673,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy-tweak",
+    "categories": []
+  },
+  {
+    "name": "FDLib",
+    "curse_project_id": 1271749,
+    "index_id": 78832,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fdlib",
+    "categories": []
+  },
+  {
+    "name": "FTB Ez Crystals",
+    "curse_project_id": 1271909,
+    "index_id": 78894,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ez-crystals",
+    "categories": []
+  },
+  {
+    "name": "Lethality - A Terramity Addon",
+    "curse_project_id": 1282036,
+    "index_id": 79537,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lethality-a-terramity-addon",
+    "categories": []
+  },
+  {
+    "name": "Fallen Gems & Affixes",
+    "curse_project_id": 1286177,
+    "index_id": 79950,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fallen-gems-affixes",
+    "categories": []
+  },
+  {
+    "name": "The Sound of Rain",
+    "curse_project_id": 1302230,
+    "index_id": 81647,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/the-sound-of-rain",
+    "categories": []
+  },
+  {
+    "name": "Fluidium",
+    "curse_project_id": 1306029,
+    "index_id": 81737,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fluidium",
+    "categories": []
+  },
+  {
+    "name": "Tinker's Planner  Reborn",
+    "curse_project_id": 1307719,
+    "index_id": 82069,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-planner-reborn",
+    "categories": []
+  },
+  {
+    "name": "Bosses'Rise - Epic Souls like boss fights",
+    "curse_project_id": 1314084,
+    "index_id": 82656,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bossesrise",
+    "categories": []
+  },
+  {
+    "name": "Immersive Fixes",
+    "curse_project_id": 1326199,
+    "index_id": 84044,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immersive-fixes",
+    "categories": []
+  },
+  {
+    "name": "Empty NBT Tag Fix (Item Stack Fix)",
+    "curse_project_id": 1327575,
+    "index_id": 84350,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/empty-nbt-tag-fix",
+    "categories": []
+  },
+  {
+    "name": "Compact Mekanism Machines Plus",
+    "curse_project_id": 1329766,
+    "index_id": 84418,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/compact-mekanism-machines-plus",
+    "categories": []
+  },
+  {
+    "name": "Cataclysm & BetterCombat - Compatibility",
+    "curse_project_id": 1335102,
+    "index_id": 85025,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cataclysm-bettercombat-compatibility",
+    "categories": []
+  },
+  {
+    "name": "[TaCZ] IronsArms - Iron's Spells 'n Spellbooks & Timeless and Classics Zero",
+    "curse_project_id": 1342532,
+    "index_id": 85645,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ironsarms",
+    "categories": []
+  },
+  {
+    "name": "Agricraft Create Compatiblity",
+    "curse_project_id": 1341846,
+    "index_id": 85757,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/agricraft-create-compatiblity",
+    "categories": []
+  },
+  {
+    "name": "Yukami's Sophisticated Backpack Tab",
+    "curse_project_id": 1343253,
+    "index_id": 85846,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/yukamis-sophisticated-backpack-tab",
+    "categories": []
+  },
+  {
+    "name": "Mortality - A Terramity Addon",
+    "curse_project_id": 1344730,
+    "index_id": 85934,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mortality-a-terramity-addon",
+    "categories": []
+  },
+  {
+    "name": "Inventory Particles",
+    "curse_project_id": 1339689,
+    "index_id": 85959,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-particles",
+    "categories": []
+  },
+  {
+    "name": "SoulpliedEnergistics-backport",
+    "curse_project_id": 1352883,
+    "index_id": 86813,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/soulpliedenergistics-1-20-1-backport",
+    "categories": []
+  },
+  {
+    "name": "Sanctified Legacy - Iron's Spells Addon",
+    "curse_project_id": 1368461,
+    "index_id": 88672,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sanctified-legacy",
+    "categories": []
+  },
+  {
+    "name": "Duplicationless",
+    "curse_project_id": 1380105,
+    "index_id": 89759,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/duplicationless",
+    "categories": []
+  },
+  {
+    "name": "MossyLib",
+    "curse_project_id": 1399257,
+    "index_id": 91741,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mossylib",
+    "categories": []
+  },
+  {
+    "name": "Fast Recipe Search",
+    "curse_project_id": 1406509,
+    "index_id": 92486,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fast-recipe-search",
+    "categories": []
+  },
+  {
+    "name": "Doppler",
+    "curse_project_id": 1405911,
+    "index_id": 92820,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/doppler",
+    "categories": []
+  },
+  {
+    "name": "Fallen Lib",
+    "curse_project_id": 1404737,
+    "index_id": 92857,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/fallen-lib",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Advanced-Utilities",
+    "curse_project_id": 1398445,
+    "index_id": 93003,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-advanced-utilities",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Advanced-Tools",
+    "curse_project_id": 1397176,
+    "index_id": 93004,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-advanced-tools",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Advanced-Materials",
+    "curse_project_id": 1398449,
+    "index_id": 93005,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-advanced-materials",
+    "categories": []
+  },
+  {
+    "name": "Tinkers' Advanced-Core",
+    "curse_project_id": 1396422,
+    "index_id": 93006,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-advanced-core",
+    "categories": []
+  },
+  {
+    "name": "GrappleVS",
+    "curse_project_id": 1414208,
+    "index_id": 93209,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/grapplevs",
+    "categories": []
+  },
+  {
+    "name": "Particle Interactions Reforged",
+    "curse_project_id": 1422599,
+    "index_id": 94311,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/particle-interactions-reforged",
+    "categories": []
+  },
+  {
+    "name": "Refined Storage (Fixes) Mixin",
+    "curse_project_id": 1431536,
+    "index_id": 95116,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mct-refined-storage-mixin",
+    "categories": []
+  },
+  {
+    "name": "BetterEnd: Before Dawn",
+    "curse_project_id": 1435127,
+    "index_id": 95502,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/betterend-forge",
+    "categories": []
+  },
+  {
+    "name": "BetterNether: Before Dawn",
+    "curse_project_id": 1422293,
+    "index_id": 95503,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/betternether-forge",
+    "categories": []
+  },
+  {
+    "name": "BCLib: Before Dawn",
+    "curse_project_id": 1422283,
+    "index_id": 95504,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bclib-forge",
+    "categories": []
+  },
+  {
+    "name": "WunderLib: Before Dawn",
+    "curse_project_id": 1422273,
+    "index_id": 95516,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/wunderlib-forge",
+    "categories": []
+  },
+  {
+    "name": "Lagless: FPS Optimizer",
+    "curse_project_id": 1438799,
+    "index_id": 95587,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/lagless",
+    "categories": []
+  },
+  {
+    "name": "Enchanting Infuser x Apotheosis Patch",
+    "curse_project_id": 1446225,
+    "index_id": 96170,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/enchanting-infuser-x-apotheosis-patch",
+    "categories": []
+  },
+  {
+    "name": "Electroblob's Wizardry Redux",
+    "curse_project_id": 1405790,
+    "index_id": 96357,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/electroblobs-wizardry-redux",
+    "categories": []
+  },
+  {
+    "name": "AnvilCore 🔨 [DISCONTINUED]",
+    "curse_project_id": 1470821,
+    "index_id": 98973,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/anvilcore",
+    "categories": []
+  },
+  {
+    "name": "Oculus Unofficial",
+    "curse_project_id": 1476003,
+    "index_id": 100053,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/oculus-unofficial",
+    "categories": []
+  },
+  {
+    "name": "Sophisticated Inventory Interactions",
+    "curse_project_id": 1491239,
+    "index_id": 101441,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/sophisticated-inventory-interactions",
+    "categories": []
+  },
+  {
+    "name": "Iron's Lib",
+    "curse_project_id": 1492763,
+    "index_id": 102152,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/irons-lib",
+    "categories": []
+  },
+  {
+    "name": "Just Dire Things [Forge]",
+    "curse_project_id": 1533501,
+    "index_id": 107111,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/just-dire-things-forge",
+    "categories": []
+  },
+  {
+    "name": "Tag Stacker",
+    "curse_project_id": 1537624,
+    "index_id": 107976,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tag-stacker",
+    "categories": []
+  },
+  {
+    "name": "Quark Zeta Fixin",
+    "curse_project_id": 1550551,
+    "index_id": 109438,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/quark-zeta-fixin",
+    "categories": []
+  },
+  {
+    "name": "Solas Shader",
+    "curse_project_id": 678384,
+    "index_id": 131744,
+    "url": "https://www.curseforge.com/minecraft/shaders/solas-shader",
+    "categories": []
+  },
+  {
+    "name": "Complementary Shaders - Unbound",
+    "curse_project_id": 385587,
+    "index_id": 142875,
+    "url": "https://www.curseforge.com/minecraft/shaders/complementary-unbound",
+    "categories": []
+  },
+  {
+    "name": "Apothic Fishing",
+    "curse_project_id": 1567024,
+    "index_id": 152384,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/apothic-fishing",
+    "categories": []
+  },
+  {
+    "name": "MekaFissionAlterer",
+    "curse_project_id": 1573317,
+    "index_id": 153876,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mekafissionalterer",
+    "categories": []
+  }
+]
