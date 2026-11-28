@@ -32,7 +32,7 @@
 "cf:1161049","Industrial Foregoing: Extra Upgrades","exclude","Excluded-parent addon or dedicated integration; preserve source history"
 "cf:1086142","More Industrial Foregoing Addons (MIFA)","exclude","Excluded-parent addon or dedicated integration; preserve source history"
 "cf:395617","Botanical Machinery","exclude","Excluded-parent addon or dedicated integration; preserve source history"
-"cf:237333","Futurepack Mod - Now with flyable Spaceships!","recommend-exclude","Futurepack: no published 1.21.1 NeoForge release found; coherent research progression; owner decision pending"
+"cf:237333","Futurepack Mod - Now with flyable Spaceships!","referred-tmt","Owner requested TMT recommendation; https://github.com/heatwaveqc/Too-Much-Tech-Modpack/issues/19. Off active TMC review, no permanent prohibition or port authorization."
 "cf:1533501","Just Dire Things","keep","Owner explicit keep; target release and dependencies still to resolve"
 "cf:245506","MineColonies","exclude","Owner rejection of named mod/ecosystem"
 "cf:1030830","Oritech","exclude","Owner rejection of named mod/ecosystem"
@@ -162,3 +162,4 @@
 "lead:ironsspellsspeechtospell","Iron's Spells Speech-to-spell","exclude","Excluded-parent addon or dedicated integration; preserve source history"
 "lead:ironsspellsincantation","Iron's Spells: Incantation","exclude","Excluded-parent addon or dedicated integration; preserve source history"
 "lead:ironsspellsspokensorcery","Iron's Spells: Spoken Sorcery","exclude","Excluded-parent addon or dedicated integration; preserve source history"
+"cf:927064","All the Wizard Gear","exclude","Publisher dependency listing requires Iron's Spells, already owner-excluded: https://www.curseforge.com/minecraft/mc-mods/all-the-wizard-gear/relations/dependencies . Derived excluded-parent rule."
