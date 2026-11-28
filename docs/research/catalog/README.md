@@ -32,3 +32,6 @@ All 1,181 source-pack project IDs preserved with exact source file IDs. Named Do
 
 ## Limits / next action
 26 exact source IDs still have no verified names (including one placeholder). 0 named entries remain unresolved function. Source identity grouping is conservative; some unverified modern ports, renamed projects and candidate names still need project ID reconciliation, and non-equivalent competitors must not be collapsed. Functional categories are primary editorial navigation, not exhaustive capability claims. Prior TMM classifications are version/family-specific; don't apply blindly to old release variants. No technical compatibility or survival-acquisition validation. Next: resolve remaining unknowns and select target-version providers; owner decides major removal/exceptions. No coding.
+
+## Selection decisions — 2026-11-28
+[Owner decision record](owner-decisions-2026-11-28.md) and [selection crosswalk](selection-decisions.csv) record the first exclusion pass. The families.csv owner_selection_status column supersedes earlier editorial dispositions. Historical counts remain unchanged; selection counts are separate in summary.json.
