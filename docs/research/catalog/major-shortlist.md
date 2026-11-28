@@ -22,3 +22,6 @@ Use formal 9-domain threshold plus personal/base breadth, not popularity. **No r
 - Avaritia, Vampirism, Ice and Fire, superheroes and discrete powerful gear generally not Major absent actual 9-domain breadth. Individual dimensions/boss mods are not whole-playthrough systems by virtue of content size.
 ## Review boundary
 TMM confirmed scores are for surveyed native versions and approved families, not the exact old BeanPack releases. Ranges for other systems are triage estimates based on known features/publisher pages, no formal per-axis scoring. See major-review.csv for source, rationale and tier. No new policy override; retain owner explicitly requested features until owner decides exclusions.
+
+## Owner decision update — 2026-11-28
+Superseded recommendations: see [owner decisions](owner-decisions-2026-11-28.md) and the live selection column in families.csv. Futurepack remains recommendation only.
