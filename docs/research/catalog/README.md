@@ -35,3 +35,6 @@ All 1,181 source-pack project IDs preserved with exact source file IDs. Named Do
 
 ## Selection decisions — 2026-11-28
 [Owner decision record](owner-decisions-2026-11-28.md) and [selection crosswalk](selection-decisions.csv) record the first exclusion pass. The families.csv owner_selection_status column supersedes earlier editorial dispositions. Historical counts remain unchanged; selection counts are separate in summary.json.
+
+## Review batches — 2026-11-28
+See [review guide](review-batches.md), [sortable review table](review-batches.csv), and per-domain group documents. Futurepack referred to TMT #19; All the Wizard Gear excluded under existing Iron's Spells dependency rule. No other owner choices changed. Prior decision document is a historical snapshot; live selection column controls.
