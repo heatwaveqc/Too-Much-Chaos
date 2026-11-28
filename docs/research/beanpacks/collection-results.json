@@ -1,0 +1,70 @@
+[
+  {
+    "pack": "refried",
+    "project_id": 610895,
+    "file_id": 4914734,
+    "minecraft": "1.18.2",
+    "catalog_index_id": 44900,
+    "observed_utc": "2026-11-28T15:06:08.616280+00:00",
+    "catalog_count": 497,
+    "archive_sha256": "3acd3ed01859e86496379a4af967946c1a1fc0deff02986ee14d661af2c98085",
+    "archive_url": "https://mediafilez.forgecdn.net/files/4914/734/BeanPack%20Refried-104R.zip",
+    "manifest_name": "BeanPack Refried",
+    "manifest_version": "104R",
+    "loaders": [
+      {
+        "id": "forge-40.2.10",
+        "primary": true
+      }
+    ],
+    "manifest_count": 497,
+    "override_jar_paths": [],
+    "named_manifest_count": 487
+  },
+  {
+    "pack": "refrigerated",
+    "project_id": 392519,
+    "file_id": 5979931,
+    "minecraft": "1.19.2",
+    "catalog_index_id": 60398,
+    "observed_utc": "2026-11-28T15:06:09.801225+00:00",
+    "catalog_count": 626,
+    "archive_sha256": "46ee82a4da787cbb4feada28cc200536e7012f984c0008942498dedf66eb2f28",
+    "archive_url": "https://mediafilez.forgecdn.net/files/5979/931/BeanPack%20Refrigerated-4.3R.zip",
+    "manifest_name": "BeanPack Refrigerated",
+    "manifest_version": "4.3R",
+    "loaders": [
+      {
+        "id": "forge-43.4.6",
+        "primary": true
+      }
+    ],
+    "manifest_count": 626,
+    "override_jar_paths": [],
+    "named_manifest_count": 611
+  },
+  {
+    "pack": "regurgitated",
+    "project_id": 646530,
+    "file_id": 8245298,
+    "minecraft": "1.20.1",
+    "catalog_index_id": 49423,
+    "observed_utc": "2026-11-28T15:06:11.321496+00:00",
+    "catalog_count": 653,
+    "archive_sha256": "8ec9d14874cef8375584f3506973a9a07c85136fc65039800a2d46fa188935f9",
+    "archive_url": "https://mediafilez.forgecdn.net/files/8245/298/Regurgitated-8.8R.zip",
+    "manifest_name": "Regurgitated",
+    "manifest_version": "8.8R",
+    "loaders": [
+      {
+        "id": "forge-47.4.15",
+        "primary": true
+      }
+    ],
+    "manifest_count": 653,
+    "override_jar_paths": [
+      "overrides/mods/memoryleakfix-forge-1.17+-1.1.5.jar"
+    ],
+    "named_manifest_count": 637
+  }
+]

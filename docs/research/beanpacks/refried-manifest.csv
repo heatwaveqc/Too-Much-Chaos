@@ -1,0 +1,498 @@
+curse_project_id,curse_file_id,required,catalog_name
+32274,4532901,True,JourneyMap
+55438,4374992,True,MrCrayfish's Furniture Mod (Legacy)
+59613,4859142,True,EnderTanks
+60028,4501726,True,Aquaculture 2
+60089,3578801,True,Mouse Tweaks
+64760,4795144,True,Security Craft
+69162,4801048,True,CoFH Core
+69163,4782927,True,Thermal Expansion
+70496,3734491,True,BdLib
+71738,4859140,True,ShetiPhianCore
+74072,4509008,True,Tinkers Construct
+74924,4509007,True,Mantle
+220311,3780216,True,Silent's Gems
+222880,4788649,True,Thermal Foundation
+222967,3544622,True,Ping
+223565,4790995,True,Draconic Evolution
+223622,3873885,True,Advanced Generators
+223703,4352472,True,CompactStorage
+223794,4733112,True,Applied Energistics 2
+223852,3807626,True,Storage Drawers
+224218,3905502,True,Compact Machines
+224713,3546224,True,Bow Infinity Fix (Forge/Fabric)
+224791,3953207,True,Blood Magic 
+225643,3936568,True,Botania
+226410,4860857,True,ProjectE
+228525,4556713,True,Bookshelf
+230976,3693140,True,Fast Leaf Decay
+231095,4119191,True,Chisels & Bits - For Forge
+231382,4790968,True,Brandon's Core
+231484,4065856,True,Cooking for Blockheads
+231951,4412849,True,Immersive Engineering
+232131,4412630,True,Default Options
+232758,4905958,True,Cyclops Core
+233019,4019126,True,AI Improvements: Performance Tuning
+233071,4513973,True,Crafting Tweaks
+233105,4277564,True,McJtyLib
+233113,4451640,True,Chance Cubes
+235577,4412854,True,TrashSlot
+235595,3646750,True,Not Enough Wands
+236307,4905962,True,Integrated Dynamics
+237065,3957096,True,ContentTweaker
+237307,4016730,True,Cosmetic Armor Reworked
+237333,4555761,True,Futurepack Mod - Now with flyable Spaceships!
+237366,4376882,True,ArmorPlus
+237664,4183356,True,Iron Furnaces
+238086,4377177,True,KubeJS
+238222,4593548,True,Just Enough Items (JEI)
+238372,3859673,True,Neat
+238747,3574005,True,Mod Name Tooltip
+238911,3795235,True,Grappling Hook Mod
+239197,4886430,True,CraftTweaker
+239286,4658622,True,Cyclic
+240630,4445746,True,Just Enough Resources (JER)
+240950,4468504,True,RFTools Dimensions
+241160,4412692,True,NetherPortalFix
+241319,4001490,True,Reliquary Reincarnations
+241895,3830926,True,KleeSlabs
+242195,4569313,True,Dark Utilities
+242818,4607274,True,CodeChicken Lib 1.8.+
+242998,3708359,True,Silent Lib (silentlib)
+243076,4902316,True,Refined Storage
+243121,3840125,True,Quark
+245174,3951068,True,Ender Storage 1.8.+
+245211,3965688,True,The One Probe
+245287,3740184,True,Morph-o-Tool
+245506,4738983,True,MineColonies
+245755,4513844,True,Waystones
+246550,3927796,True,Prefab
+246640,4576465,True,Mystical Agriculture
+246939,3699221,True,Water Strainer
+246974,3721906,True,Solar Flux Reborn
+247007,4391353,True,Common Capabilities
+247401,3765149,True,HammerLib
+247560,4854973,True,Oh The Biomes You'll Go
+247921,4702617,True,ZeroCore 2
+248020,4713885,True,Flux Networks
+248055,3584757,True,TheDragonLib
+248353,4672484,True,EverlastingAbilities
+248787,4770822,True,AppleSkin
+250277,4715934,True,Extreme Reactors
+250294,3776175,True,Modular Routers
+250363,3642382,True,AutoRegLib
+250398,4555742,True,Controlling
+250419,4736547,True,Enchantment Descriptions
+250763,4379832,True,RFTools Control
+250832,3670034,True,OpenBlocks Elevator
+251389,4724174,True,Integrated Tunnels
+251396,3883932,True,InfinityLib
+251407,3666468,True,Client Tweaks
+252848,3858196,True,Nature's Compass
+254241,4569273,True,Mob Grinding Utils
+254268,4661451,True,Torchmaster
+255902,4027885,True,Wither Skeleton Tweaks
+256247,4574832,True,Mystical Agradditions
+257814,4629846,True,CreativeCore
+258371,4794551,True,Valkyrien Skies (Forge/Fabric)
+258587,3683773,True,ItemPhysic Full
+260912,4415119,True,XNet
+261251,3800660,True,Bad Wither No Cookie - Reloaded
+261348,4406602,True,Avaritia 1.1x
+261924,3830914,True,Farming for Blockheads
+264231,4614465,True,Ice and Fire: Dragons
+264738,3564095,True,Better Than Mending
+265917,3812175,True,JEI Integration
+266515,4401654,True,Industrial Foregoing
+266936,4807881,True,JAOPCA
+267458,3787858,True,Ultimate Car Mod
+267602,3933537,True,ConnectedTexturesMod
+268250,4818720,True,Immersive Petroleum
+268387,4430386,True,Extended Crafting
+268560,3875976,True,Mekanism
+268566,3875978,True,Mekanism Generators
+268567,3875979,True,Mekanism Tools
+268647,4293800,True,Global XP
+271050,4120720,True,Doggy Talents
+271740,3929072,True,Toast Control
+272302,3713972,True,Refined Storage Addons
+272335,4831151,True,Cucumber Library
+272515,4111314,True,Better Advancements
+273744,4583207,True,U Team Core
+276951,4398246,True,Comforts
+277616,3571539,True,Spice of Life: Carrot Edition
+278993,3677571,True,Bonsai Trees 4
+280510,3801087,True,AttributeFix
+281849,4777632,True,PneumaticCraft: Repressurized
+282001,4630521,True,CC: Tweaked
+282313,3757606,True,TipTheScales
+282837,4724064,True,Additional Enchanted Miner
+282947,3772892,True,Baubley Heart Canisters
+283644,4500363,True,Placebo
+284324,3732908,True,Emojiful
+284497,3908627,True,Iron Jetpacks
+287342,4789313,True,Titanium
+287357,4791817,True,Integrated Crafting
+289412,4760361,True,FTB Quests
+289466,4807892,True,Progressive Bosses
+290209,4087998,True,RFTools Power
+291737,4759910,True,Thermal Innovation
+291874,3804257,True,Serene Seasons
+291936,3732916,True,FindMe
+292038,3735839,True,Better Ping Display
+293425,4770591,True,Alchemistry
+293426,4655485,True,AlchemyLib
+294574,4723066,True,Music Player
+295780,4441711,True,Roots Classic
+295910,4728150,True,Integrated Terminals
+296646,3895059,True,DEUF - Duplicate Entity UUID Fix
+296676,3756675,True,Culinary Construct (Forge/Fabric/Quilt)
+296686,4555830,True,Gauges and Switches
+297039,4361861,True,Silent Gear
+297680,4006021,True,Additional Structures
+298187,4412996,True,Building Gadgets
+298275,3739497,True,Click Machine
+298744,3909656,True,Structurize
+299602,4656917,True,Instrumental Mobs
+300331,4016411,True,Simply Light
+301034,4720113,True,Entangled
+301700,4027518,True,Gobber
+301829,3710768,True,MC Paint
+303278,3907553,True,Multi-Piston
+303557,4318511,True,Better Animals Plus
+303657,4596407,True,Kiwi 🥝
+305840,3686851,True,Absent by Design
+306770,3846086,True,Patchouli
+307152,4297619,True,Champions
+307788,3617200,True,Refined Storage: Requestify
+308380,4819408,True,PackagedAuto
+308663,4452956,True,Snow! Real Magic! ⛄
+308989,3650485,True,Caelus API
+309674,4553322,True,Item Filters
+309858,4729924,True,Forbidden and Arcanus
+309927,4590652,True,Curios API
+312353,4614546,True,Artifacts
+312918,3788736,True,Blue Skies
+313402,4750423,True,ProjectE Integration
+313866,4112663,True,Engineer's Decor
+313970,4634636,True,Apotheosis
+314515,4791168,True,Draconic Additions
+314645,3800690,True,Immersive Posts
+314905,4167384,True,FTB Ranks
+314906,4494633,True,FTB Chunks
+316867,3928753,True,Electrodynamics
+316873,3553486,True,Charm of Undying (Fabric/Forge/Quilt)
+317716,3601975,True,Elytra Slot
+318646,3928751,True,Nuclear Science
+319194,3759157,True,Glassential
+319596,4823461,True,Pehkui
+320926,4059979,True,Scalable Cat's Force
+322861,4819535,True,PackagedExCrafting
+322896,3928750,True,Modular Force Fields Systems
+324973,4612221,True,Dungeon Crawl
+325492,3669531,True,Light Overlay (Rift/Forge/Fabric)
+326041,4373521,True,RFTools Base
+326895,4365140,True,Upgrade Aquatic
+327968,4497799,True,GoProne
+328085,4835188,True,Create
+331936,3783096,True,Citadel
+332640,3910816,True,Advanced Mining Dimension
+336184,4074264,True,Enigmatic Legacy
+340666,4770566,True,ChemLib
+342466,4380977,True,RFTools Utility
+342543,4910696,True,Mahou Tsukai
+342584,4860332,True,Collective
+342929,4034865,True,Compressium
+345425,3875980,True,Mekanism Additions
+345779,4480789,True,Plonk
+347706,4515002,True,RFTools Builder
+348521,4633387,True,Cloth Config API
+349447,4782920,True,Ensorcellation
+349596,3827025,True,
+350006,4069708,True,RFTools Storage
+350660,3974163,True,Unity: Dark Edition
+351264,4513187,True,Kotlin for Forge
+351491,4903094,True,Extra Disks
+351725,4599796,True,Macaw's Bridges
+352039,4590024,True,Macaw's Roofs
+353399,4759878,True,Archer's Paradox
+353882,3737321,True,DimStorage
+353928,4804779,True,Botany Pots
+353942,4390069,True,Snow Under Trees
+354339,3697234,True,Open Loader
+354674,3797654,True,Splashy
+356236,3699372,True,Loot Bag Mod
+356483,4015218,True,Industrial Agriculture
+356801,4027293,True,Potions Master
+357362,3768422,True,[DEPRECATED] Additional Bars [NeoForge]
+357557,3677573,True,Libnonymous
+358700,3545748,True,More Dragon Eggs
+359540,4847892,True,Macaw's Furniture
+360203,3823106,True,Guard Villagers
+361276,4796104,True,Lootr
+361385,4767277,True,Pam's HarvestCraft 2 - Crops
+361579,4505375,True,spark
+362528,3965454,True,Decorative Blocks
+363363,4033047,True,Extreme sound muffler - (Neo)
+363569,4750670,True,Macaw's Windows
+363703,4010650,True,Goblin Traders
+365460,4360314,True,Pam's HarvestCraft 2 - Trees
+365578,3723285,True,Decorative Blocks Compat
+366140,3814624,True,Dynamic View and Simulation Distances
+367167,3059792,True,Chocapic13' Shaders
+367706,4655941,True,FancyMenu
+367734,3734197,True,Pocket Storage
+368223,3932280,True,
+368293,3820310,True,Repurposed Structures
+368718,3950183,True,JEITweaker
+371813,3808085,True,Crash Utilities
+372534,3951938,True,Pam's HarvestCraft 2 - Food Core
+374087,3901389,True,Mana Gear
+374771,3858458,True,Ender Mail
+375088,4603885,True,Dragon Mounts: Legacy
+376351,3808242,True,Framed Compacting Drawers
+376753,3669575,True,[Forge/NeoForged/Fabric] BeehiveTooltips
+377448,3807783,True,Beyond Earth
+377897,4257307,True,Productive Bees
+378646,4649903,True,Macaw's Doors
+378802,4804138,True,Structure Gel API
+379208,3763334,True,Rings of Ascension
+379232,4786694,True,Tesseract
+382216,3991478,True,Blueprint
+383129,4870880,True,Connected Glass
+383182,3916710,True,XNet Gases
+385587,4913943,True,Complementary Shaders - Unbound
+386134,4781902,True,FTB Ultimine
+386380,4763556,True,Iam Music Player [Forge/Fabric]
+388172,4181370,True,GeckoLib
+388364,4484496,True,Easier Sleeping
+388800,4632727,True,Polymorph
+388908,4580451,True,Simple Planes
+389665,3855186,True,
+390717,4851596,True,Starter Kit
+392236,4377393,True,Vending Machine
+392748,3751434,True,JEI Enchantment Info
+392805,3826151,True,CleanCut
+393149,3683668,True,Runelic
+394535,4606892,True,Trash Cans
+395078,3854062,True,Infernal Expansion
+395617,4748308,True,Botanical Machinery
+395620,4625308,True,Item Collectors
+396234,3683674,True,Pig Pen Cipher
+398521,4679315,True,Farmer's Delight
+398623,3788448,True,Flat Bedrock (Forge / Fabric)
+399558,4393837,True,Construction Wand
+400058,4044205,True,MythicBotany
+400085,4496089,True,Upgraded Netherite
+400337,3754868,True,Otyacraft Engine [Forge/Fabric]
+400514,3887794,True,Easy Villagers
+400933,4841544,True,Macaw's Trapdoors
+401273,3745269,True,'Dustrial Decor
+401648,4030561,True,BetterF3
+401955,4543053,True,Ars Nouveau
+402231,3998848,True,Pam's HarvestCraft 2 - Food Extended
+404465,4396792,True,FTB Library
+404468,4579981,True,FTB Teams
+405593,3975599,True,ATO - All the Ores
+406959,4759912,True,Thermal Locomotion
+407174,3759881,True,Shutup Experimental Settings!
+410168,4312234,True,ExtraStorage
+410295,4514906,True,Konkrete
+410811,4560421,True,FTB Essentials (Forge & Fabric)
+411357,4908455,True,Botany Trees
+412082,4548315,True,Supplementaries
+412525,3909225,True,LibX
+415438,3947782,True,Croptopia
+416294,4069880,True,Rhino
+416935,3886212,True,Valhelsia Core
+417645,4095825,True,Just Enough Professions (JEP)
+417802,4548643,True,Gateways to Eternity
+418651,3787382,True,KubeJS Mekanism
+419699,4521465,True,Architectury API
+421694,4843021,True,KubeJS Thermal
+421770,3747177,True,KubeJS Immersive Engineering
+421850,4428184,True,
+422301,4913629,True,Sophisticated Backpacks
+423476,4569810,True,project-423476
+425991,3911357,True,Buddycards
+426266,3924571,True,Animal Tamer
+426558,3853078,True,Alex's Mobs
+428277,4056686,True,KubeJS Blood Magic
+429235,4074294,True,FerriteCore
+431906,3874507,True,Super Saturation
+433068,4328018,True,Presence Footsteps (Forge)
+438332,4715404,True,SuperMartijn642's Config Lib
+438447,3785992,True,"Enhanced Celestials - Blood, Blue, & Harvest (Super) Moons"
+439890,4683727,True,Create Crafts & Additions
+441647,4567924,True,FramedBlocks
+442508,4047163,True,When Dungeons Arise - Forge!
+443900,3819249,True,Pipez
+443915,3928752,True,Ballistix
+445025,3565298,True,Time in a bottle standalone
+446253,3804089,True,Better Biome Blend
+446870,4007869,True,RSInfinityBooster
+448233,4406217,True,Entity Culling Fabric/Forge
+450269,4797065,True,Adaptive Performance Tweaks
+450659,4578112,True,Small Ships
+451682,3725041,True,No Villager Death Messages
+452645,4100669,True,Interdimensional Wireless Transmitter
+453925,4204541,True,Macaw's Fences and Walls
+454372,4788136,True,SuperMartijn642's Core Lib
+454382,4906822,True,Cable Tiers
+456956,4293291,True,Chipped
+456996,3670425,True,SlimyFloor
+457570,4462832,True,Configured
+459929,4071160,True,Applied Energistics 2 Wireless Terminals
+460341,4558635,True,Mini Utilities
+460819,3544496,True,Lazy DataFixerUpper(LazyDFU) [FORGE]
+462128,4801646,True,Tax Free Levels
+463155,3705945,True,Falling Leaves (NeoForge/Forge)
+463703,4388004,True,UtilitiX
+465066,3678612,True,ExpandAbility
+465109,4307858,True,InsaneLib
+465575,3778231,True,YUNG's Better Strongholds
+466792,4703282,True,Create Stuff 'N Additions
+469301,3544598,True,Village Artifacts
+470193,3833738,True,Connectivity
+471136,4640913,True,Lemon Lib
+474438,3889853,True,Origins (Forge)
+476409,4065584,True,Budschie's Morph Mod
+476863,4579120,True,Blood Smeltery
+479100,4399691,True,Solar Craft
+484954,3843498,True,More Villagers
+486778,3555587,True,Fix Experience Bug (now with FABRIC and FORGE versions)
+490653,4692793,True,Ice and Fire: Dragonseeker
+491794,4016461,True,Explorer's Compass
+492246,4609586,True,Max Health Fix
+495476,4707477,True,Puzzles Lib
+495693,3810400,True,Farsight [Forge/Neo]
+496030,4732814,True,Enigmatic Graves
+496394,3756127,True,Nether's Delight
+498797,4127480,True,More Axolotl Variants Mod
+499980,4747959,True,Moonlight Lib
+501590,4677232,True,Additional Lanterns
+509575,3745494,True,Observable
+511770,4590535,True,Drippy Loading Screen
+511965,3944664,True,More Mekanism Processing
+513688,4559078,True,Terralith
+513857,4518835,True,OAuth
+517564,3696048,True,Better Azalea
+518211,4278847,True,Pylons
+518284,4260148,True,Tinkers' Rapier
+518567,3910423,True,Mekanism Fission Recipe
+519973,4287330,True,Tinker's Planner
+520110,4035917,True,Iceberg
+522992,4399032,True,BlockUI
+523013,3712896,True,Randomium Ore
+525447,4672149,True,JourneyMap Integration
+526754,4394900,True,Botany Pots Tiers
+526854,3706539,True,
+527361,4285040,True,Domum Ornamentum
+531188,4555245,True,
+531761,4442615,True,Balm
+532727,4437095,True,
+533748,4545742,True,Chalk
+534502,4118354,True,Load My Resources
+535933,3859302,True,Dynamic Electricity
+536660,3777944,True,YUNG's Bridges
+537901,3988035,True,The Wild Backport
+539097,4033023,True,Industrial Contraptions (by FTB)
+541617,4645826,True,Json Things
+543972,4110152,True,Refined Cooking
+544033,4399823,True,Convenient Curios Container
+546151,3777659,True,Myrtrees
+546554,4251889,True,Beyond Earth: Giselle Addon
+549716,4124303,True,Serene Seasons - Pam's HarvestCraft 2: Crops Compat
+551151,4001502,True,Enchanting Infuser
+551520,3750013,True,Better Fps - Render Distance
+551894,4358571,True,Better Compatibility Checker
+552176,3683373,True,Amplified Nether
+552574,4593797,True,Hostile Neural Networks
+556448,3984913,True,Alex's Delight
+559313,3787188,True,AEInfinityBooster
+560323,3669114,True,Feature NBT Deadlock Be Gone
+560595,3721969,True,Too Many Glyphs
+561087,4818018,True,APTweaks: Core (11.x Classic)
+561137,4797054,True,APTweaks: Gamerules (11.x Classic)
+561439,4797055,True,APTweaks: Items (11.x Classic)
+561625,4063132,True,Creeper Overhaul
+561885,4644953,True,Just Zoom
+563495,3829638,True,Immersive FX
+563734,3857874,True,Builder's Delight (Forge)
+563928,3957976,True,TerraBlender
+563963,4797057,True,APTweaks: Player Login Optimization and Protection (11.x Classic)
+564792,4569023,True,Create: Alloyed
+565368,3601527,True,NoChatLag [Fabric & Forge] [1.16-1.18]
+566649,4454049,True,
+566700,4410972,True,Upgraded Core
+566866,4410976,True,Upgraded Netherite : Items
+566868,4410975,True,Upgraded Netherite : Ultimerite
+570050,4646478,True,Little Logistics
+570630,4105690,True,LootJS: KubeJS Addon
+573708,4818020,True,APTweaks: Spawn (11.x Classic)
+574300,3968835,True,Applied Mekanistics
+574856,4494903,True,Rubidium
+575698,4550679,True,Ars Creo
+576589,4899765,True,PolyLib
+579107,3787479,True,KubeJS Tinkers Construct
+580129,4525496,True,Quests Additions
+581495,4578744,True,Oculus
+582327,3797990,True,Server Performance - Smooth Chunk Save
+583228,4476365,True,Simple Backups
+585546,4743101,True,BisectHosting Server Integration Menu
+592449,4432693,True,
+594006,3718047,True,Easy Shulker Boxes
+596879,3707321,True,Radon
+597007,4380758,True,Ars Omega
+597522,4852799,True,Eccentric Tome
+597824,3831430,True,PAUCAL
+602680,4692397,True,Tinkers Integrations and Tweaks
+606159,3754865,True,Auudio
+609886,4819568,True,PackagedMekemicals
+609977,4913565,True,
+610127,3938688,True,Origins: Classes (Forge)
+610632,4489732,True,Applied Botanics Addon
+613067,3854665,True,Audio Extension for FancyMenu v2
+616365,3863259,True,The Phantom Menace
+618298,4913626,True,Sophisticated Core
+619320,4882580,True,Sophisticated Storage
+620563,4519573,True,CreeperHost Presents Chickens
+624518,4715368,True,Gobber Delight (A Farmer's Delight Add-on)
+626839,4066820,True,LaserIO
+627557,4913944,True,Complementary Shaders - Reimagined
+630620,4706140,True,Fastload
+631016,3950598,True,YUNG's Better Desert Temples
+631401,3855148,True,YUNG's Better Witch Huts
+633227,3830378,True,Parcel Prizes
+633483,4525198,True,Powah! (Rearchitected)
+634571,3903132,True,Just Enough Immersive Multiblocks
+637529,4275637,True,Delightful
+650658,4126451,True,Serene Seasons Fix
+651738,4789517,True,Iron Bookshelves
+654384,4877485,True,Eureka! Ships! for Valkyrien Skies (Forge/Fabric)
+659897,4631182,True,Iris & Oculus Flywheel Compat
+665658,4668131,True,Canary
+670986,4800858,True,Saturn
+678936,4588516,True,Beansources
+681874,4109902,True,ExtendedExchange
+682954,4019638,True,Create-PBR
+686055,4427731,True,Mekanism Tweaks
+686058,4139305,True,Nyf's Spiders
+689238,4032731,True,YUNG's Better Ocean Monuments
+689467,4846230,True,Packet Fixer
+709416,4541526,True,Tinkers' Levelling Addon
+709936,4431439,True,SebastrnLib
+709964,4127453,True,More Axolotl Variants API
+790626,4863000,True,ModernFix
+811436,4396026,True,Tinkers' JSON Things
+817651,4428187,True,YUNG's Better Nether Fortresses
+821790,4594803,True,Lightspeed - Launch optimizations
+833035,4420753,True,Harvest Level Tweaker
+839581,4447910,True,ImmediatelyFast Reforged (Unofficial) - DISCONTINUED
+840788,4457157,True,CullLessLeaves Reforged (Unofficial)
+843373,4518078,True,DimThread Reforged (Unofficial) - DISCONTINUED
+850772,4745327,True,Tinkers' Thinking
+854949,4855780,True,Fusion (Connected Textures)
+856996,4531755,True,Cristel Lib
+857141,4888760,True,Spit it out
+898746,4807866,True,Just Enough Mekanism Multiblocks
