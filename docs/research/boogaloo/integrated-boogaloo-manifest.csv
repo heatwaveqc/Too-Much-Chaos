@@ -1,0 +1,189 @@
+curse_project_id,curse_file_id,required,catalog_name
+60089,5637846,True,Mouse Tweaks
+64760,8336498,True,Security Craft
+227875,6130429,True,AtomicStryker's Infernal Mobs
+228756,5491156,True,Iron Chests
+229380,8740659,True,Inventory Pets
+237307,5610814,True,Cosmetic Armor Reworked
+237746,8140264,True,"Weather, Storms & Tornadoes"
+237749,7796187,True,CoroUtil
+238086,9396059,True,KubeJS
+238222,9205121,True,Just Enough Items (JEI)
+238546,8512536,True,Modular Force Field Systems (MFFS)
+238551,8671622,True,GraveStone Mod
+243076,8211701,True,Refined Storage
+245755,9626089,True,Waystones
+248787,7854442,True,AppleSkin
+250398,6368976,True,Controlling
+256717,5623731,True,Clumps
+263420,9067173,True,Xaero's Minimap
+283644,9153039,True,Placebo
+284876,8347493,True,DimensionalDoors
+286703,7926606,True,Immersive Vehicles (MTS)
+287342,9627555,True,Titanium
+291249,6537272,True,Doctor Who: Weeping Angels
+292217,7933734,True,"Immersive Vehicles (MTS/IV) - Official Content Pack - [OCP] - Planes, Cars, Helicopters & More!"
+309927,6529130,True,Curios API
+314906,9594476,True,FTB Chunks
+317780,9067277,True,Xaero's World Map
+321117,9406963,True,Traveler's Backpack
+324717,8591319,True,Jade 🔍
+331936,8458935,True,Citadel
+334893,9611775,True,Thematic Superheroes
+335493,7546938,True,Dynamic FPS
+341503,6858035,True,Frostbite & Brimstone
+348521,5729127,True,Cloth Config API
+351264,9641139,True,Kotlin for Forge
+351491,8031115,True,Extra Disks
+360203,8767509,True,Guard Villagers
+360438,8330365,True,Lithium
+361276,8968561,True,Lootr
+361579,6225208,True,spark
+367706,9764735,True,FancyMenu
+368825,9035078,True,Inventory Essentials
+386134,8231400,True,FTB Ultimine
+388172,9843659,True,GeckoLib
+393442,8780227,True,LambDynamicLights
+394468,8756580,True,Sodium
+401648,5873258,True,BetterF3
+404465,9650381,True,FTB Library
+404468,9434081,True,FTB Teams
+410295,5453385,True,Konkrete
+412082,9724360,True,Supplementaries
+416294,8218748,True,Rhino
+417430,9318571,True,Vanilla Backport
+419699,9608861,True,Architectury API
+429235,7524151,True,FerriteCore
+433760,9396193,True,Not Enough Animations
+448233,9752280,True,Entity Culling Fabric/Forge
+455508,8242804,True,Iris Shaders
+475117,7527945,True,FastSuite
+475642,6739364,True,Marvel Superheroes
+485681,6383261,True,
+495476,9331322,True,Puzzles Lib
+499980,9780727,True,Moonlight Lib
+511770,8552907,True,Drippy Loading Screen
+514923,6517779,True,Tempad
+523013,9198305,True,Randomium Ore
+531761,9406246,True,Balm
+532286,9587512,True,Just Enough Effect Descriptions (JEED)
+533097,9344813,True,Concurrent Chunk Management Engine
+535416,7132062,True,Gigeresque
+538392,9646793,True,Modonomicon
+549225,7530361,True,Framework
+570073,5973188,True,Resourceful Lib
+580036,8240430,True,Enhanced Boss Bars
+580555,8081408,True,EMI
+581931,4703814,True,Old Iron Chest
+616457,7264731,True,Lodestone
+627557,8884654,True,Complementary Shaders - Reimagined
+628539,9818953,True,Every Compat (Wood Good)
+638351,9629335,True,Replication
+639842,8430183,True,Better Combat [Fabric & Forge]
+658587,7389814,True,playerAnimator
+666198,7103440,True,MoreJS
+667299,7437845,True,YetAnotherConfigLib
+686911,9165518,True,ImmediatelyFast
+714059,6467772,True,Resourceful Config
+783499,9070792,True,Infinity Gauntlet Core
+790626,9309399,True,ModernFix
+817423,9303606,True,AzureLib
+817709,9804296,True,Integrated API
+836630,8938115,True,Better Fog
+841890,8061947,True,Athena
+848032,6010596,True,Transmog
+849519,9030241,True,e4mc
+852662,5770623,True,Overflowing Bars
+852665,7232511,True,Mutant Monsters
+858542,5831692,True,Searchables
+865273,8734053,True,Stellar View
+897116,7473565,True,MrCrayfish's Furniture Mod: Refurbished
+898963,9006294,True,Apothic Attributes
+905855,8843010,True,Colourful Containers GUI
+936015,9170709,True,Lithostitched
+938643,5453382,True,Melody
+940057,6054947,True,
+949555,7338300,True,BadOptimizations
+955501,9767284,True,The Time Vortex (TARDIS)
+964608,8984311,True,ATi Structures
+964853,8672733,True,Abyssal Decor
+981829,8899025,True,Infinite Dimensions
+997634,9318519,True,Platform
+1010827,8587525,True,Uranus
+1030830,9070323,True,Oritech
+1040076,9784982,True,IceAndFire Community Edition
+1044992,9326605,True,Nature's Spirit
+1051360,9547498,True,Opposing Force
+1055925,6952385,True,ScalableLux
+1064034,8777532,True,Attribute Setter
+1072905,7738312,True,Jupiter
+1083303,7417618,True,BlueLib
+1084468,7205496,True,
+1091339,9498307,True,AllTheLeaks (Memory Leak Fix)
+1108052,7502579,True,Exclusions Lib
+1108604,8761412,True,Wan's Ancient Beasts
+1111833,8707156,True,Jaden's Nether Expansion
+1125946,9818798,True,Just Another Witchery Remake
+1128934,7587089,True,Colourful Containers: Modded GUI Compat
+1134319,6182632,True,Modern Lucky Block
+1153301,9698606,True,KubeJS Oritech
+1154099,8636685,True,Crash Assistant
+1158628,8707151,True,Elysium API
+1181408,9402867,True,Databank
+1189749,7388827,True,Better Gravestones
+1205426,9817268,True,Advanced Loot Info (ALI)
+1220460,9643902,True,Gnetum
+1230497,6359014,True,Refined Storage - JEI Integration
+1264556,7591337,True,Pastel
+1285973,9005637,True,Better Clouds
+1306763,6768497,True,True Dovah
+1308486,8830175,True,Epic Structures: Villages 
+1342344,6976125,True,Excalibur | Lootr Retextured
+1357724,9387323,True,FTB Chunks x Xaero's Compat
+1368607,9740270,True,Vista
+1387229,7933542,True,Immersive Vehicles - Official Automobile Pack - [OAmP] - Best Cars Race and new cars Ultimate Drive
+1390924,8552908,True,Drippy Early Loading Module
+1413424,9692290,True,Book of Dragons
+1414959,9567036,True,Reliable Recipes
+1416960,9619018,True,Thematic Core
+1418069,9379262,True,Hats (Classic)
+1420447,9806737,True,Reliable Remover
+1430192,9701739,True,Cybernetics
+1450759,9803431,True,Reliable Replacer
+1456876,7921238,True,Re-Retro Damage Indicators
+1474053,8364295,True,Stellar View Mixin Renderer
+1501318,8837503,True,Epic Structures: Dungeons
+1504802,9819387,True,Antarchy
+1521718,9763484,True,NeoSync
+1528087,9353770,True,Viltrumite Flight
+1538807,8299074,True,Scorched Guns Neoforged
+1541149,9617276,True,MalisisDoors Reborn
+1545589,9341926,True,Ancient Dried Spawn Eggs
+1553010,9848254,True,Viltrumite
+1555131,8152708,True,Electric Boogaloo
+1562434,8185253,True,Cartographer's Quills
+1568908,8605002,True,Dark Loading Screen Neoforge
+1572737,8235194,True,Orbital Railgun: Renewed
+1600197,8611815,True,Epic Structures: Jungle Temples
+1601832,9722094,True,Sizeable Foliage
+1605658,9568168,True,Just Enough Threads [JEI Startup Optimize]
+1613404,9585102,True,Alex's Caves Neo
+1620400,8830395,True,Enhanced Block Entities Reloaded
+1630975,9517708,True,Devourer of Gods
+1631047,8779846,True,Marvel Legacy
+1637623,8576077,True,Better Advanced Tooltips
+1645713,9784492,True,Modern Morph
+1661923,9817262,True,Advanced Core Info (ACI)
+1672331,8867800,True,
+1676445,9823075,True,Fight Club
+1686754,9535277,True,Sinew
+1689768,9527937,True,MezzConfig
+1700593,9802971,True,AntOS Computer | Quests + Guidebook
+1711771,9003485,True,Miner's Dreams
+1727217,9064493,True,Berks Dragon Academy
+1740480,9857181,True,Integrated Superheroes
+1741821,9743181,True,Anthology: Time & Space API
+1746930,9857159,True,Boogaloo Core
+1766276,9692240,True,FAUNA Engine
+1777386,9398955,True,Integregted Greg
+1831453,9822351,True,Phobia Filter | Arachnophobia
