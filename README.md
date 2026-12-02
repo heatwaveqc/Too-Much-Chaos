@@ -6,4 +6,12 @@ A multiplayer Minecraft modpack for unpredictable encounters, absurd contraption
 
 Development target: Minecraft 1.21.1 / NeoForge / Java 21 (provisional until dependency resolution). No playable build yet.
 
-Developer documentation will live under `docs/`; this is a public development repository, not a player guide. Do not include gameplay secrets in player-facing release notes.
+## Development
+- [Agent and engineering contract](AGENTS.md)
+- [Design record](docs/DESIGN.md) (developer spoilers)
+- [Mod discovery roster](docs/MOD-ROSTER.md)
+- [Feature specifications](docs/FEATURES.md) (developer spoilers)
+- [Work ledger](docs/WORK-LEDGER.md)
+- [Pack staging](pack/README.md) and [first-party modules](mods/README.md)
+
+This public development repository is not a player guide. Do not include gameplay secrets in player-facing release notes.
