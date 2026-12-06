@@ -11,3 +11,9 @@ Developer documentation will live under `docs/`; this is a public development re
 ## Development governance
 
 Read [AGENTS.md](AGENTS.md) and the [current Tyr Development Standards](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/AGENTS.md) before contributing. Resolve the exact current standards revision per work session; CI/build tooling and software dependencies remain pinned. See [downstream review policy](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/workflows/adoption.md).
+
+## Foundation records
+
+- [Initial design](docs/DESIGN.md) and [feature specifications](docs/FEATURES.md) — historical developer records; later owner decisions supersede them.
+- [Initial roster](docs/MOD-ROSTER.md), [catalog research](docs/research/catalog/README.md), and [live issues](https://github.com/heatwaveqc/Too-Much-Chaos/issues).
+- [Initial work ledger](docs/WORK-LEDGER.md), [pack staging](pack/README.md), and [first-party modules](mods/README.md).
