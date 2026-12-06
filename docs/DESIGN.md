@@ -1,4 +1,7 @@
 # Design record — 2026-11-28
+
+**Historical foundation snapshot (2026-11-28). Later owner decisions in linked issues and the [catalog selection record](research/catalog/owner-decisions-2026-11-28.md) take precedence; this document is not a new approval or complete current design.**
+
 ## Confirmed direction
 - Too Much Chaos: incoherent kitchen-sink modpack, no mod treated as mandatory centerpiece, no pack-wide progression. Doni Bobes non-horror mods, Integrated Boogaloo and BeanPack family are discovery sources. Beachparty, rats, ants, cyberzombies, Origins, vampires, Ice and Fire, Sophisticated Storage, Create and weird add-ons (including Estrogen), Avaritia-style extreme gear, insect/creature armies, Chaos Space Marines are requested targets. Exact providers subject to compatibility research.
 - Quest book sometimes useful. Comedy, surprise and multiplayer interaction; technical stability is not optional.

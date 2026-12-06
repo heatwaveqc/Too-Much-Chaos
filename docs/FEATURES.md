@@ -1,4 +1,7 @@
 # First-party feature specifications
+
+**Historical initial specifications; later owner decisions and live linked issues supersede this snapshot. Do not infer implementation approval or current completeness from these notes.**
+
 Status: design/research only. No implementation or runtime acceptance claimed. See linked issues in WORK-LEDGER.md.
 
 ## Bean Exchange (#2)

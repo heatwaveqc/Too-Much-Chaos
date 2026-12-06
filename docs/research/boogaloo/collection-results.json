@@ -1,0 +1,24 @@
+[
+  {
+    "pack": "integrated-boogaloo",
+    "project_id": 1501592,
+    "file_id": 9857722,
+    "minecraft": "1.21.1",
+    "catalog_index_id": 164361,
+    "observed_utc": "2026-11-28T15:15:04.299493+00:00",
+    "catalog_count": 188,
+    "archive_sha256": "4b169eb680053dbf9b1ec0b0a06bf4455765298415c79e82ff2e497369fbe590",
+    "archive_url": "https://mediafilez.forgecdn.net/files/9857/722/Integrated-Boogaloo-1.2.3.zip",
+    "manifest_name": "Integrated Boogaloo",
+    "manifest_version": "1.2.3",
+    "loaders": [
+      {
+        "id": "neoforge-21.1.267",
+        "primary": true
+      }
+    ],
+    "manifest_count": 188,
+    "override_jar_paths": [],
+    "named_manifest_count": 184
+  }
+]

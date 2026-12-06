@@ -1,4 +1,7 @@
 # Candidate roster — discovery snapshot 2026-11-28
+
+**Historical discovery snapshot only. For subsequent researched candidates, exclusions and owner selection, use [catalog research](research/catalog/README.md), [owner roster decisions](research/catalog/owner-decisions-2026-11-28.md) and [issue #1](https://github.com/heatwaveqc/Too-Much-Chaos/issues/1). This is not the active roster.**
+
 Target: Minecraft 1.21.1 NeoForge, Java 21 (provisional). This is not a pinned or independently reverified installation manifest. Exact provider, version, side, license, dependencies and compatibility must be recorded in issue #1 before pinning. Some names are legacy, ambiguous, or incompatible. Do not install every candidate blindly.
 
 ## Owner-requested families and targets

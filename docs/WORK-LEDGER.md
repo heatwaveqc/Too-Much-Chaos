@@ -1,4 +1,7 @@
-# Canonical work ledger
+# Initial work ledger — historical snapshot
+
+**Historical bootstrap inventory, not the live canonical status. The [GitHub issue ledger](https://github.com/heatwaveqc/Too-Much-Chaos/issues) is authoritative; later issue checkpoints and completed research supersede this snapshot.**
+
 Snapshot: 2026-11-28, America/Phoenix. Issues carry live details; reconcile this ledger after transitions. No coding claims, no runtime build or feature acceptance.
 
 | Issue | Scope | State | Next owner/action |
