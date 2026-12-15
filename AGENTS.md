@@ -1,10 +1,10 @@
 # Too Much Chaos — agent bootstrap and local contract
 
-Shared repository: heatwaveqc/Tyr-Development-Standards
+Shared repository: Tyr-Development/Tyr-Development-Standards
 Governance ref: main (resolve full SHA at session startup)
 Profile: Minecraft
 
-Read [current shared core](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/AGENTS.md), applicable routes and Minecraft profile at the same resolved current main SHA, plus this local contract. Record the SHA; recheck before mutations/build decisions, material scope changes and handoff; reload at a safe transaction boundary. If unavailable stop affected mutations. Follow [adoption and downstream review](https://github.com/heatwaveqc/Tyr-Development-Standards/blob/main/workflows/adoption.md); keep executable build/CI tooling and software artifacts pinned. Before build selection/dispatch, flag pending standards-review issues, applicability and owner/next action; preserve existing authorization gates.
+Read [current shared core](https://github.com/Tyr-Development/Tyr-Development-Standards/blob/main/AGENTS.md), applicable routes and Minecraft profile at the same resolved current main SHA, plus this local contract. Record the SHA; recheck before mutations/build decisions, material scope changes and handoff; reload at a safe transaction boundary. If unavailable stop affected mutations. Follow [adoption and downstream review](https://github.com/Tyr-Development/Tyr-Development-Standards/blob/main/workflows/adoption.md); keep executable build/CI tooling and software artifacts pinned. Before build selection/dispatch, flag pending standards-review issues, applicability and owner/next action; preserve existing authorization gates.
 
 ## Local contract
 - Independent multiplayer chaos-first modpack, not horror or mandatory central progression. Owner controls gameplay, roster, balance, architecture and release decisions; approved issues and research under docs/ are the durable record. Preserve deliberately absurd balance and localization jokes while fixing technical failures. Do not expose secret recipes in player-facing material.
